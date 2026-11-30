@@ -12,6 +12,7 @@ import Vocabulary from './pages/Vocabulary'
 import WrongBook from './pages/WrongBook'
 import Import from './pages/Import'
 import Settings from './pages/Settings'
+import { CePage, CE_NAV_LABEL } from './features/ce'
 import Dictionary from './components/dictionary/Dictionary'
 import { Modal } from './components/ui/Modal'
 import { exportAll } from './utils/storage'
@@ -19,6 +20,7 @@ import { exportAll } from './utils/storage'
 export type ViewName =
   | 'home'
   | 'practice'
+  | 'ce'
   | 'news'
   | 'philosophy'
   | 'translation'
@@ -33,6 +35,7 @@ const NAV: { view: ViewName; label: string }[] = [
   { view: 'news', label: "News Reading" },
   { view: 'philosophy', label: "Science and Philosophy" },
   { view: 'practice', label: "Practice" },
+  { view: 'ce', label: CE_NAV_LABEL },
   { view: 'translation', label: "Paraphrasing" },
   { view: 'writing', label: "Writing" },
   { view: 'vocabulary', label: "Vocabulary" },
@@ -51,6 +54,7 @@ export type PageProps = {
 const VIEWS: Record<ViewName, (props: PageProps) => JSX.Element> = {
   home: Home as (props: PageProps) => JSX.Element,
   practice: Practice as (props: PageProps) => JSX.Element,
+  ce: CePage as unknown as (props: PageProps) => JSX.Element,
   news: News as (props: PageProps) => JSX.Element,
   philosophy: SciencePhilosophy as (props: PageProps) => JSX.Element,
   translation: Translation as (props: PageProps) => JSX.Element,

@@ -33,6 +33,7 @@ export function pushToCloud(): Promise<SyncResult> {
         settings: { ...settings, extras: {
           patterns: normalize(snapshot[STORAGE_KEYS.patterns], []),
           dictHistory: normalize(snapshot[STORAGE_KEYS.dictHistory], {}),
+          ceAttempts: normalize(snapshot[STORAGE_KEYS.ceAttempts], []),
         } },
       }
       const { error } = await supabase!.from('user_data').upsert(row, { onConflict: 'user_id' })
@@ -73,6 +74,7 @@ export async function pullFromCloud(): Promise<SyncResult> {
     if (settings.extras) {
       cloud[STORAGE_KEYS.patterns] = normalize(settings.extras.patterns, [])
       cloud[STORAGE_KEYS.dictHistory] = normalize(settings.extras.dictHistory, {})
+      if (settings.extras.ceAttempts !== undefined) cloud[STORAGE_KEYS.ceAttempts] = normalize(settings.extras.ceAttempts, [])
     }
     const failed = importAll(JSON.stringify(cloud), { local: false })
     if (failed.length) throw new Error(failed.join('、'))

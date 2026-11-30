@@ -96,6 +96,8 @@ export function PracticeSession({ question, isReview = false, onExit, onGraded }
           total: t,
           lastAt: Date.now(),
           completed: true,
+          // Keep the read marker when a practice session updates the record.
+          readAt: prev.readAt,
         },
       }
     })

@@ -157,6 +157,8 @@ export interface QuestionProgress {
   total: number
   lastAt: number
   completed: boolean
+  // First time the reading material was opened by this account.
+  readAt?: number
 }
 export type Progress = Record<string, QuestionProgress>
 
@@ -221,6 +223,7 @@ export const STORAGE_KEYS = {
   patterns: 'ekw:patterns',
   settings: 'ekw:settings',
   dictHistory: 'ekw:dictHistory',
+  ceAttempts: 'ekw:ceAttempts',
 } as const
 
 export type StorageKey = (typeof STORAGE_KEYS)[keyof typeof STORAGE_KEYS]

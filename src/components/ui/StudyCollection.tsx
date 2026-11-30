@@ -8,22 +8,33 @@ import { EmptyState } from './EmptyState'
 interface Props {
   questions: Question[]
   onOpen: (id: string) => void
+  /* Optional per-article read timestamps; when provided the list shows read state. */
+  readAt?: Record<string, number>
 }
 
 /* Shared PubMed-style results for the study collections. */
-export function StudyCollection({ questions, onOpen }: Props) {
+export function StudyCollection({ questions, onOpen, readAt }: Props) {
   const [source, setSource] = useState('')
   const [incomplete, setIncomplete] = useState(false)
+  const [unreadOnly, setUnreadOnly] = useState(false)
   const [progress] = useLocalStorage<Progress>(STORAGE_KEYS.progress, {})
   const sources = useMemo(() => [...new Set(questions.map(q => q.sourceLabel))].sort(), [questions])
-  const shown = questions.filter(q => (!source || q.sourceLabel === source) && (!incomplete || !progress[q.id]?.completed))
+  const readCount = readAt ? questions.filter(q => readAt[q.id]).length : 0
+  const shown = questions.filter(q => (!source || q.sourceLabel === source)
+    && (!incomplete || !progress[q.id]?.completed)
+    && (!unreadOnly || !readAt?.[q.id]))
 
   return (
     <div className="study-collection">
       <div className="pm-results-head" role="status">
         <b>{shown.length} {shown.length === 1 ? 'result' : 'results'}</b>
-        {(source || incomplete) && (
-          <button className="text-link" type="button" onClick={() => { setSource(''); setIncomplete(false) }}>Clear filters</button>
+        {readAt && (
+          <span className="study-read-summary">
+            {readCount} of {questions.length} read
+          </span>
+        )}
+        {(source || incomplete || unreadOnly) && (
+          <button className="text-link" type="button" onClick={() => { setSource(''); setIncomplete(false); setUnreadOnly(false) }}>Clear filters</button>
         )}
       </div>
       <div className="pm-results-layout">
@@ -43,6 +54,12 @@ export function StudyCollection({ questions, onOpen }: Props) {
               <input type="checkbox" checked={incomplete} onChange={e => setIncomplete(e.target.checked)} />
               Incomplete
             </label>
+            {readAt && (
+              <label className="pm-filter-item">
+                <input type="checkbox" checked={unreadOnly} onChange={e => setUnreadOnly(e.target.checked)} />
+                Unread only
+              </label>
+            )}
           </div>
           <p className="study-filter-note">Open a result to start an exercise and view its reference material.</p>
         </aside>
@@ -67,8 +84,11 @@ export function StudyCollection({ questions, onOpen }: Props) {
                   {q.vocabNotes?.length ? <div className="study-keywords">Keywords: {q.vocabNotes.slice(0, 3).map(v => v.split(' ')[0]).join(' · ')}</div> : null}
                 </div>
                 <div className="docsum__side">
+                  {readAt && (readAt[q.id]
+                    ? <span className="study-read" title={`Read ${new Date(readAt[q.id]).toLocaleDateString()}`}>Read</span>
+                    : <span className="study-unread">Unread</span>)}
                   {record?.completed ? <span className="study-completed">Completed</span> : 'Not practiced'}
-                  {record?.total ? <div>Best score: {record.bestScore}/{record.total}</div> : null}
+                  {record?.attempts ? <div>Best score: {record.bestScore}/{record.total}</div> : null}
                 </div>
               </article>
             )

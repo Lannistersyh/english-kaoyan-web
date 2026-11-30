@@ -66,5 +66,10 @@ export function validStoredData(key: StorageKey, value: unknown): boolean {
       return object(value) && typeof value.promptThinkingOnWrong === 'boolean'
     case STORAGE_KEYS.dictHistory:
       return records(value, row => object(row) && number(row.count) && typeof row.unlocked === 'boolean' && number(row.timestamp))
+    case STORAGE_KEYS.ceAttempts:
+      return list(value, row => id(row.id) && id(row.paperId) && number(row.startedAt) && number(row.finishedAt)
+        && number(row.score) && number(row.total)
+        && list(row.answers, entry => number(entry.no) && text(entry.text) && number(entry.score)
+          && optional(entry, 'ticks', ticks => Array.isArray(ticks) && ticks.every(n => number(n) && Number.isInteger(n)))))
   }
 }

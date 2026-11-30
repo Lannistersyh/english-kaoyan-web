@@ -15,6 +15,7 @@ Recreate the desktop shortcut with `npm run create-shortcut`. Start without open
 The October 2026 update adds 8 sourced past exam writing tasks and 16 original mock exercises. The bank contains 72 sets and 296 objective subquestions. See [the collection notes and sources](docs/question-bank-2026-10.md). In **Practice**, search **October 2026** for the new objective sets; past exam emails and notices are under **Writing**.
 
 - Cloze, reading, heading matching, gap-fill, and paragraph reordering with answer explanations.
+- **C-E translation trainer for English I Part C**: six past papers (2021–2026), five underlined sentences each, per-sentence 2-point self-assessment against scoring points. Its interface is English; reference translations and analysis stay in Chinese. See [the module notes](docs/ce-translation.md).
 - English paraphrasing with reference answers, structural guidance, and optional AI feedback.
 - Writing practice, sentence patterns, news reading, science and philosophy reading, vocabulary cards, and a review book.
 - English dictionary definitions from Datamuse and local study vocabulary, unlocked after typing a word three times.

@@ -7,6 +7,8 @@ import { formatTime } from '../utils/scoring'
 import { Tag } from '../components/ui/Tag'
 import { Card } from '../components/ui/Card'
 import { EmptyState } from '../components/ui/EmptyState'
+import { CeDashboardCard } from '../features/ce'
+import type { PageProps } from '../App'
 
 const BOARD_TARGETS = [
   { section: "Cloze", full: 10, target: 8, point: "Uncommon meanings of familiar words · Synonym discrimination · Logical connectives" },
@@ -16,7 +18,7 @@ const BOARD_TARGETS = [
   { section: "Writing Part W", full: 30, target: '23-24', point: "Picture interpretation · Functional sentence patterns · Multi-dimensional argumentation" },
 ]
 
-export default function Home() {
+export default function Home({ onNavigate }: PageProps) {
   const [progress] = useLocalStorage<Progress>(STORAGE_KEYS.progress, {})
   const [wrongRecords] = useLocalStorage<WrongRecord[]>(STORAGE_KEYS.wrongRecords, [])
   const [sessions] = useLocalStorage<Session[]>(STORAGE_KEYS.sessions, [])
@@ -83,6 +85,10 @@ export default function Home() {
            The key to 80 points is not scoring 2 more points, but logical depth and refined expression: after each question, ask yourself the three questions (How did I think at the time / How did the distractor lure me / How does the correct option paraphrase the original).
         </div>
       </Card>
+
+      <div style={{ marginTop: 30 }}>
+        <CeDashboardCard onOpen={() => onNavigate?.('ce')} />
+      </div>
 
       <Card title="Recent practice" style={{ marginTop: 30 }}>
         {recent.length === 0 ? (
