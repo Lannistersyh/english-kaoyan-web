@@ -73,7 +73,7 @@ test('The template shown on the Import page parses every advertised category', (
 })
 test('Built-in content remains complete and contains no Chinese characters', () => {
   assert.equal(data.builtinQuestions.length, 72)
-  assert.equal(data.builtinQuestions.reduce((n, q) => n + q.items.length, 0), 296)
+  assert.equal(data.builtinQuestions.reduce((n, q) => n + q.items.length, 0), 336)
   assert.equal(/\p{Script=Han}/u.test(JSON.stringify(data.builtinQuestions)), false)
 })
 test('Dictionary lookup works offline for study words and uses exact English definitions online', async () => {

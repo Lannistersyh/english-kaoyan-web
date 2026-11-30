@@ -13,7 +13,7 @@ export const sciencePhilosophyArticles: Question[] = [
     source: 'builtin',
     sourceLabel: 'Nautilus',
     title: 'The Map That Ate the Territory',
-    suggestedMinutes: 8,
+    suggestedMinutes: 5,
     passage: `In his one-paragraph story "On Exactitude in Science," Jorge Luis Borges describes an empire so devoted to cartography that it commissions a map at the scale of 1:1 — a map the same size as the territory itself. Generations later, tattered fragments of this useless colossus still litter the desert, inhabited by animals and beggars. The story was published in 1946 in the collection 'El hacedor' ('The Maker'), and Borges acknowledged its source: Lewis Carroll's novel 'Sylvie and Bruno', published in 1893, in which a character describes a map of the country drawn at a scale of a mile to the mile. Carroll made the same joke seventy years earlier: the map was so large that farmers objected because it blocked the sun.
 
 The parable seems absurd, yet Silicon Valley is building its equivalent. Digital twins — precise virtual replicas of entire cities, factories, and human bodies — are proliferating. Singapore maintains a full-scale 3D model of the city-state, updated in real-time with traffic, weather, and construction data. Pharmaceutical companies build computational replicas of human organs to test drugs before clinical trials. The idea has a longer history than the phrase. NASA built physical duplicates of spacecraft during the Apollo programme so that engineers could rehearse a rescue on the ground, and the model famously helped bring Apollo 13 home. Michael Grieves gave the digital version its name in 2002, and engineering firms now maintain virtual copies of bridges, turbines and hospitals. Each is useful precisely because it is not complete: it holds the features that matter for a particular question.
@@ -79,6 +79,41 @@ The philosopher Alfred Korzybski coined the phrase "the map is not the territory
         vocabNotes: ["seduction n. temptation, attraction", "colossus n. a giant statue, a huge thing"],
         score: 2,
       },
+    
+      {
+        id: 'sp1-q4', kind: 'choice', stem: 'The author cites Lewis Carroll\'s novel \'Sylvie and Bruno\' mainly to',
+        options: [
+          { id: 'A', text: 'prove that Borges plagiarised an earlier writer' },
+          { id: 'B', text: 'show that the 1:1 map idea has a long pedigree, which makes its modern recurrence revealing' },
+          { id: 'C', text: 'argue that nineteenth-century novelists anticipated digital twins' },
+          { id: 'D', text: 'suggest that cartography has always served imperial ambitions' },
+        ],
+        correctIds: ['B'],
+        analysis: 'The second sentence notes that Carroll described the same absurd map in 1893 and that Borges acknowledged the source. The point is not priority but pattern: the fantasy keeps returning because the temptation it describes keeps returning with it.',
+        distractors: [
+          { optionId: 'A', type: "Concept substitution", why: 'Acknowledging a source is the opposite of plagiarism; the passage says Borges named Carroll openly.' },
+          { optionId: 'C', type: "Over-inference", why: 'Carroll wrote a joke about maps, not a prediction about virtual replicas of cities.' },
+        ],
+        vocabNotes: ['pedigree n. the history of an idea or family', 'recurrence n. the fact of happening again'],
+        score: 2,
+      },
+      {
+        id: 'sp1-q5', kind: 'choice', stem: 'The word \'lossy\' in the fourth paragraph most nearly means',
+        options: [
+          { id: 'A', text: 'deliberately misleading' },
+          { id: 'B', text: 'discarding some information in the process of compression' },
+          { id: 'C', text: 'impossible to interpret' },
+          { id: 'D', text: 'expensive to produce' },
+        ],
+        correctIds: ['B'],
+        analysis: '\'Partial, compressed, lossy\' describes models as compressions of reality: compression works by discarding detail, which is exactly why a map is useful and why it is not the territory.',
+        distractors: [
+          { optionId: 'A', type: "Over-inference", why: 'Losing information is not the same as intending to deceive; the danger lies in forgetting the loss, not in malice.' },
+          { optionId: 'C', type: "Degree error", why: 'A lossy model is still interpretable, which is why policymakers can use it at all.' },
+        ],
+        vocabNotes: ['lossy adj. involving loss of information (a compression term)', 'compression n. the reduction of data by discarding redundancy'],
+        score: 2,
+      },
     ],
     tips: ["Note the analogical structure between Borges's fable and modern technology (digital twins).", "Understand how the philosophical pair 'map vs territory' runs through the whole text."],
     vocabNotes: ["cartography n. the study or practice of making maps", "paradox n. a self-contradictory statement or situation", "proliferating adj. rapidly increasing", "abstraction n. the act of abstracting", "lossy adj. involving loss"],
@@ -93,7 +128,7 @@ The philosopher Alfred Korzybski coined the phrase "the map is not the territory
     source: 'builtin',
     sourceLabel: 'The Atlantic',
     title: 'Cybernetics: The Science of Control',
-    suggestedMinutes: 8,
+    suggestedMinutes: 5,
     passage: `In 1948, a mathematician at MIT named Norbert Wiener published a slim volume called "Cybernetics: or Control and Communication in the Animal and the Machine." The book proposed something radical: that the principles governing a thermostat, a human nervous system, and a wartime anti-aircraft gun were fundamentally the same. All were systems that used feedback — information about the gap between desired and actual states — to correct their behaviour. The word came from the Greek 'kybernetes', the steersman who corrects a course by watching the shore. Wiener had spent the war designing a predictor for anti-aircraft guns, a machine that had to guess where a plane would be by the time a shell arrived, and the work taught him that prediction and correction were two faces of the same loop. The book grew out of a series of conferences held in New York between 1946 and 1953, where mathematicians, anthropologists and psychiatrists argued for a decade about feedback, purpose and mind.
 
 Wiener's insight was that control is not about power but about information. A steam engine governor does not "know" physics; it merely senses that it is spinning too fast and adjusts. The human body maintains a temperature of 37°C not through central command but through millions of distributed feedback loops — sweating, shivering, vasodilation — each responding to local information. The brain itself, Wiener argued, was not a commander issuing orders but a pattern-matching organ immersed in a continuous loop of sensation and response. No single part of the body needs to know the plan. A colony of cells, a market of traders and a flock of birds all achieve coherent behaviour without a central controller, because each unit responds to local signals and the aggregate settles into a pattern. Wiener called this the difference between power systems, which push, and communication systems, which compare. The metaphor of the governor, a mechanical device that regulates a steam engine's speed, gave English the word for all such devices.
@@ -157,6 +192,41 @@ The irony is that cybernetics, the science of control, ultimately revealed the l
         vocabNotes: ["vasodilation n. vasodilation", "distributed adj. distributed"],
         score: 2,
       },
+    
+      {
+        id: 'sp2-q4', kind: 'choice', stem: 'It can be inferred from the passage that Wiener\'s wartime work on anti-aircraft prediction',
+        options: [
+          { id: 'A', text: 'convinced him that machines would replace human gunners' },
+          { id: 'B', text: 'led him to see prediction and correction as two parts of a single loop' },
+          { id: 'C', text: 'was driven mainly by commercial interest' },
+          { id: 'D', text: 'made him optimistic about the automation of warfare' },
+        ],
+        correctIds: ['B'],
+        analysis: 'The passage states that the predictor had to guess where a plane would be by the time a shell arrived, and that the work taught Wiener that prediction and correction were two faces of the same loop.',
+        distractors: [
+          { optionId: 'A', type: "Over-inference", why: 'The text describes a prediction problem, not a claim that machines replaced people.' },
+          { optionId: 'D', type: "Opposite meaning", why: 'Wiener\'s later warnings about control systems point the other way.' },
+        ],
+        vocabNotes: ['predictor n. a device that estimates a future position', 'loop n. a circuit in which output feeds back as input'],
+        score: 2,
+      },
+      {
+        id: 'sp2-q5', kind: 'choice', stem: 'The second paragraph is mainly concerned with',
+        options: [
+          { id: 'A', text: 'how central controllers allocate resources' },
+          { id: 'B', text: 'how coherent behaviour can arise without a central controller' },
+          { id: 'C', text: 'why biological systems are more efficient than machines' },
+          { id: 'D', text: 'the history of servomechanisms' },
+        ],
+        correctIds: ['B'],
+        analysis: 'The paragraph opens by denying that any single part needs the plan, then gives colonies, markets and flocks as examples of local responses producing an aggregate pattern.',
+        distractors: [
+          { optionId: 'A', type: "Opposite meaning", why: 'The paragraph argues precisely that no central controller is required.' },
+          { optionId: 'C', type: "Unsupported claim", why: 'Efficiency is never compared; the point is distributed control.' },
+        ],
+        vocabNotes: ['aggregate n. a whole formed from many parts', 'local adj. operating at a small scale rather than centrally'],
+        score: 2,
+      },
     ],
     tips: ["Note the argument structure throughout the text: theory proposed → engineering application → social warning → paradox revealed.", "Feedback is the core concept running through the whole text; note its meaning in different contexts."],
     vocabNotes: ["cybernetics n. cybernetics", "feedback n. feedback", "servomechanism n. servomechanism", "vasodilation n. vasodilation", "quantification n. quantification"],
@@ -171,7 +241,7 @@ The irony is that cybernetics, the science of control, ultimately revealed the l
     source: 'builtin',
     sourceLabel: 'Scientific American',
     title: 'Entropy and the Arrow of Time',
-    suggestedMinutes: 8,
+    suggestedMinutes: 5,
     passage: `A teacup falls from a table and shatters on the floor. No one has ever seen the reverse: shards leaping from the floor to reassemble into a cup on the table. Yet the laws of physics — Newton's mechanics, Maxwell's electromagnetism — are perfectly time-symmetric. They work equally well forwards and backwards. So why does time have a direction? Physicists call this the problem of the arrow of time. The equations describe a movie that could run backwards without breaking any rule, yet the movie we actually see has a clear direction: eggs break, smoke disperses, memories form. The direction is not in the equations. It is in the statistics.
 
 The answer, physicists tell us, is entropy. In 1865, Rudolf Clausius introduced the concept to describe the irreversible dispersal of energy in thermodynamic systems. The second law of thermodynamics states that in any closed system, entropy — disorder, randomness, the number of possible microscopic arrangements — never decreases. A shattered cup has enormously more possible arrangements than an intact one. Reassembly is not impossible, merely so improbable that it would take longer than the age of the universe. Boltzmann gave the idea its modern form. Entropy, he proposed, is a count of the microscopic arrangements consistent with what we can observe, S equals k log W, with k now named after him. A cup has few arrangements that look like a cup and innumerable arrangements that look like scattered ceramic; disorder wins not because it is favoured but because it is vastly more numerous.
@@ -237,6 +307,41 @@ Yet there is a profound puzzle here. If the fundamental laws are time-symmetric,
         vocabNotes: ["hypothesis n. hypothesis", "initial conditions initial conditions"],
         score: 2,
       },
+    
+      {
+        id: 'sp3-q4', kind: 'choice', stem: 'The claim that the arrow of time is \'a fact about our universe\'s history rather than a law of its behaviour\' implies that',
+        options: [
+          { id: 'A', text: 'the second law will eventually be repealed' },
+          { id: 'B', text: 'the direction of time follows from the universe\'s initial conditions rather than from the dynamical laws' },
+          { id: 'C', text: 'time travel is physically possible' },
+          { id: 'D', text: 'entropy is a human convention' },
+        ],
+        correctIds: ['B'],
+        analysis: 'The final paragraph distinguishes laws, which are time-symmetric, from initial conditions, which are not; the arrow comes from the low-entropy beginning, not from any law that forbids reversal.',
+        distractors: [
+          { optionId: 'A', type: "Degree error", why: 'A fact about history does not license the repeal of a law; the second law remains statistical.' },
+          { optionId: 'D', type: "Opposite meaning", why: 'The passage treats entropy as a physical count of arrangements, not a convention.' },
+        ],
+        vocabNotes: ['initial conditions n. the state of a system at the start of its evolution', 'time-symmetric adj. unchanged if the direction of time is reversed'],
+        score: 2,
+      },
+      {
+        id: 'sp3-q5', kind: 'choice', stem: 'In calling a living organism \'a local eddy of order in a river of entropy\', the author means that life',
+        options: [
+          { id: 'A', text: 'permanently reverses the increase of entropy' },
+          { id: 'B', text: 'maintains order in one place while the wider flow tends toward disorder' },
+          { id: 'C', text: 'is an illusion produced by energy gradients' },
+          { id: 'D', text: 'is organised by a central plan' },
+        ],
+        correctIds: ['B'],
+        analysis: 'An eddy is a small pattern within a larger current: it has local structure, but it is carried by the flow and does not stop it. The image matches the paragraph\'s claim that order is maintained by importing free energy and exporting disorder.',
+        distractors: [
+          { optionId: 'A', type: "Degree error", why: 'The passage says life delays the smoothing locally, not that it reverses it globally.' },
+          { optionId: 'D', type: "Unsupported claim", why: 'The eddy image is about distributed flows, not central planning.' },
+        ],
+        vocabNotes: ['eddy n. a small circular current within a larger flow', 'gradient n. a difference in a quantity across space'],
+        score: 2,
+      },
     ],
     tips: ["Note the timeline throughout the text: 1865 Clausius → 1948 Shannon → the Big Bang.", "Understand the core tension between \"time-symmetric laws\" and \"a reality in which time has a direction\"."],
     vocabNotes: ["entropy n. entropy", "thermodynamics n. thermodynamics", "dispersal n. dispersal", "exquisite adj. exquisite", "miraculous adj. miraculous"],
@@ -251,7 +356,7 @@ Yet there is a profound puzzle here. If the fundamental laws are time-symmetric,
     source: 'builtin',
     sourceLabel: 'Aeon',
     title: "Godel's Gift: Why Mathematics Cannot Complete Itself",
-    suggestedMinutes: 8,
+    suggestedMinutes: 5,
     passage: `In 1931, a quiet Austrian logician named Kurt Godel delivered a devastating blow to the foundations of mathematics. His incompleteness theorems proved that in any formal system powerful enough to describe basic arithmetic, there will always be true statements that cannot be proved within the system. Mathematics, the most rigorous of human endeavours, is inherently incomplete. The blow was aimed at a specific programme. David Hilbert had proposed, in 1928, that mathematics could be formalised completely, that it could be proved consistent, and that there would be a mechanical procedure to decide any mathematical question. Godel's theorems demolished the first and third hopes; a second theorem, published alongside the first, showed that no consistent system of arithmetic could prove its own consistency.
 
 The proof works through a brilliant act of self-reference. Godel showed how to construct a mathematical statement that essentially says: "This statement cannot be proved within this system." If the statement is false, then it can be proved — but a system that proves false statements is inconsistent. If the statement is true, then it cannot be proved — confirming what it asserts. Either the system is inconsistent, or it is incomplete. The construction is the ancestor of every self-reference paradox. Godel assigned numbers to symbols, so that statements about statements became statements about arithmetic, and a sentence could now talk about its own provability. The technical machinery is intricate, but the shape of the argument is the old liar's paradox, given a formal body and a proof that the body cannot repair itself.
@@ -317,6 +422,41 @@ In a sense, Godel liberated mathematics from the illusion of completeness. Like 
         vocabNotes: ["liberated v. liberated", "uncharted adj. uncharted, unknown"],
         score: 2,
       },
+    
+      {
+        id: 'sp4-q4', kind: 'choice', stem: 'The author\'s comparison of a formal system to a map suggests that',
+        options: [
+          { id: 'A', text: 'mathematical systems should be judged only by their usefulness' },
+          { id: 'B', text: 'the power and the limits of a formal system come from the same source: what it leaves out' },
+          { id: 'C', text: 'maps are more reliable than axioms' },
+          { id: 'D', text: 'mathematics will eventually be completed' },
+        ],
+        correctIds: ['B'],
+        analysis: 'The final paragraph says a formal system, like a map, is defined by what it omits; its power comes from compression and its limits from the same source.',
+        distractors: [
+          { optionId: 'A', type: "Irrelevant option", why: 'Usefulness is not the criterion the passage discusses; it is about completeness and provability.' },
+          { optionId: 'D', type: "Opposite meaning", why: 'The essay concludes that mathematics can never be finished.' },
+        ],
+        vocabNotes: ['axiom n. a statement accepted without proof as a starting point', 'provability n. the property of being derivable within a system'],
+        score: 2,
+      },
+      {
+        id: 'sp4-q5', kind: 'choice', stem: 'In the final paragraph, \'Godel\'s wilderness\' refers to',
+        options: [
+          { id: 'A', text: 'statements that are true but lie beyond the reach of any given axiom system' },
+          { id: 'B', text: 'mistakes made by careless mathematicians' },
+          { id: 'C', text: 'areas of mathematics that have no practical application' },
+          { id: 'D', text: 'the inconsistency of arithmetic' },
+        ],
+        correctIds: ['A'],
+        analysis: 'The sentence after the metaphor defines it: the wilderness contains statements that are true, meaningful, and permanently beyond the reach of any given set of axioms.',
+        distractors: [
+          { optionId: 'B', type: "Concept substitution", why: 'The wilderness is not error; it is truth that a system cannot capture.' },
+          { optionId: 'D', type: "Opposite meaning", why: 'Godel\'s theorem assumes consistency and shows incompleteness, not inconsistency.' },
+        ],
+        vocabNotes: ['wilderness n. an unmapped region, here used metaphorically', 'incompleteness n. the property of a system that cannot prove all its truths'],
+        score: 2,
+      },
     ],
     tips: ["Understanding self-reference is the key mechanism of the whole text.", "Note the extension of the argument from Gödel to Turing: from mathematics to computation."],
     vocabNotes: ["incompleteness n. incompleteness", "axiom n. axiom", "self-reference n. self-reference", "algorithm n. algorithm", "uncharted adj. unknown"],
@@ -331,7 +471,7 @@ In a sense, Godel liberated mathematics from the illusion of completeness. Like 
     source: 'builtin',
     sourceLabel: 'The New Yorker',
     title: 'The Paradigm Shift: How Science Really Progresses',
-    suggestedMinutes: 8,
+    suggestedMinutes: 5,
     passage: `The popular image of science is one of steady accumulation: each generation adding new facts to an ever-growing pile of knowledge. Thomas Kuhn destroyed this comforting picture in 1962 with "The Structure of Scientific Revolutions," arguing that science does not progress by accumulation but by revolution — by what he called "paradigm shifts." Kuhn was a physicist turned historian. He arrived at the idea by reading Aristotle's physics and realising that it was not simply bad Newtonian physics but a different, coherent way of seeing motion. That shock, the recognition that past science is not error but another world, became the seed of the book, which has sold over a million copies and is cited in almost every discipline.
 
 A paradigm, in Kuhn's sense, is not merely a theory but an entire worldview: a set of assumptions, methods, standards, and exemplary problems that define what counts as legitimate science. Normal science — the everyday work of most scientists — operates within an existing paradigm, solving puzzles that the paradigm defines. Anomalies — observations that don't fit — are typically ignored, explained away, or attributed to experimental error. Normal science is conservative by design. It assumes the paradigm is right and spends its energy on puzzles the paradigm has already defined: measuring constants, extending theories to new cases, refining instruments. This work is not uncreative; it is the ordinary labour that makes a tradition productive. Kuhn compared it to solving a jigsaw puzzle: the picture is already on the box, and the skill lies in fitting the pieces.
@@ -396,6 +536,41 @@ What makes Kuhn's insight enduring is its universality. Paradigm shifts occur no
         vocabNotes: ["defect v. defect, switch allegiance", "critical mass critical mass"],
         score: 2,
       },
+    
+      {
+        id: 'sp5-q4', kind: 'choice', stem: 'Kuhn\'s comparison of normal science to solving a jigsaw puzzle implies that',
+        options: [
+          { id: 'A', text: 'normal science is uncreative and therefore worthless' },
+          { id: 'B', text: 'normal science is productive precisely because its framework is already given' },
+          { id: 'C', text: 'scientists never question the picture on the box' },
+          { id: 'D', text: 'puzzles are solved by trial and error alone' },
+        ],
+        correctIds: ['B'],
+        analysis: 'The passage says the picture is already on the box and the skill lies in fitting the pieces: the shared framework is what makes the work possible, not what makes it trivial.',
+        distractors: [
+          { optionId: 'A', type: "Degree error", why: 'The passage explicitly denies that this work is uncreative.' },
+          { optionId: 'C', type: "Over-inference", why: 'Kuhn\'s account is about when the framework is questioned, not that it never is.' },
+        ],
+        vocabNotes: ['puzzle-solving n. work within an accepted framework', 'framework n. the assumptions that define a problem'],
+        score: 2,
+      },
+      {
+        id: 'sp5-q5', kind: 'choice', stem: 'In the passage, \'anomalies\' are best described as',
+        options: [
+          { id: 'A', text: 'observations that resist explanation within the current paradigm' },
+          { id: 'B', text: 'experiments that were poorly designed' },
+          { id: 'C', text: 'theories competing with the dominant one' },
+          { id: 'D', text: 'errors introduced by textbooks' },
+        ],
+        correctIds: ['A'],
+        analysis: 'The passage defines them as observations that do not fit and are typically ignored, explained away, or blamed on error until they accumulate.',
+        distractors: [
+          { optionId: 'B', type: "Concept substitution", why: 'An anomaly is a genuine mismatch, not necessarily a methodological mistake.' },
+          { optionId: 'C', type: "Partially true", why: 'Rival theories emerge after the crisis, but they are not what the word denotes.' },
+        ],
+        vocabNotes: ['anomaly n. something that deviates from the expected pattern', 'paradigm n. the framework of assumptions within which science is done'],
+        score: 2,
+      },
     ],
     tips: ["Note the structure of the philosophical debate between Kuhn and Popper.", "Understand that \"paradigm\" is not just a theory, but an entire worldview."],
     vocabNotes: ["paradigm n. paradigm", "anomaly n. anomaly", "revolution n. revolution", "adherent n. follower", "arbitrary adj. arbitrary"],
@@ -410,7 +585,7 @@ What makes Kuhn's insight enduring is its universality. Paradigm shifts occur no
     source: 'builtin',
     sourceLabel: 'Nature',
     title: 'Heisenberg\'s Uncertainty: Seeing Changes What You See',
-    suggestedMinutes: 8,
+    suggestedMinutes: 5,
     passage: `In 1927, Werner Heisenberg, a 26-year-old German physicist, formulated a principle that shattered the classical dream of perfect knowledge. The uncertainty principle states that there is a fundamental limit to how precisely you can simultaneously know a particle's position and its momentum. The more accurately you measure one, the less accurately you can know the other. This is not a limitation of instruments — it is a feature of reality. The principle is a statement about pairs of quantities, not about clumsy instruments. Position and momentum are conjugate variables; so are energy and time, and the components of a particle's spin along different axes. The product of their uncertainties has a lower bound set by Planck's constant, a number so small that the fuzziness is invisible for a falling apple and decisive for an electron.
 
 The reason is startlingly simple. To observe an electron, you must bounce something off it — typically a photon of light. But photons carry energy, and hitting a tiny electron with a photon is like trying to locate a billiard ball by shooting another billiard ball at it in the dark. The collision tells you where the ball was, but it also knocks it to a new position. You cannot observe without disturbing. Heisenberg first illustrated the limit with a thought experiment: a gamma-ray microscope. To see an electron, you need light of a wavelength comparable to its size, and such light carries enough momentum to alter the electron's motion. Later physicists preferred a different formulation, in which the uncertainty is not caused by the measurement but is a property of the quantum state itself.
@@ -476,6 +651,41 @@ Yet physicists have learned to work with uncertainty rather than against it. Qua
         vocabNotes: ["clockwork mechanism clockwork mechanism", "casino n. casino"],
         score: 2,
       },
+    
+      {
+        id: 'sp6-q4', kind: 'choice', stem: 'The author mentions Bell\'s theorem primarily to show that',
+        options: [
+          { id: 'A', text: 'Einstein\'s objections were vindicated by experiment' },
+          { id: 'B', text: 'the classical alternatives to quantum mechanics have been experimentally excluded' },
+          { id: 'C', text: 'quantum mechanics is merely a provisional theory' },
+          { id: 'D', text: 'hidden variables provide the best explanation of the data' },
+        ],
+        correctIds: ['B'],
+        analysis: 'The paragraph says Bell showed that no theory of local hidden variables could reproduce the predictions, and that later experiments ruled out the classical alternatives.',
+        distractors: [
+          { optionId: 'A', type: "Opposite meaning", why: 'The experiments went against the classical picture Einstein hoped for.' },
+          { optionId: 'D', type: "Opposite meaning", why: 'Local hidden variables are precisely what Bell\'s theorem excludes.' },
+        ],
+        vocabNotes: ['hidden variable n. an unobserved property supposed to determine measurement outcomes', 'local adj. not requiring faster-than-light influence'],
+        score: 2,
+      },
+      {
+        id: 'sp6-q5', kind: 'choice', stem: 'The word \'epistemic\' in the third paragraph is used to describe',
+        options: [
+          { id: 'A', text: 'a limitation that comes from what we can know rather than from reality itself' },
+          { id: 'B', text: 'a mistake in the design of an experiment' },
+          { id: 'C', text: 'a philosophical doctrine about ethics' },
+          { id: 'D', text: 'a property of every quantum state' },
+        ],
+        correctIds: ['A'],
+        analysis: 'The sentence contrasts epistemic ignorance with a real indeterminacy in the world: in classical physics the particle has both values whether or not anyone looks.',
+        distractors: [
+          { optionId: 'B', type: "Concept substitution", why: 'The contrast is between kinds of limitation, not between good and bad experiments.' },
+          { optionId: 'D', type: "Over-specific claim", why: 'The word describes our knowledge, not a feature of the state itself.' },
+        ],
+        vocabNotes: ['epistemic adj. relating to knowledge or its limits', 'indeterminate adj. not having a definite value before measurement'],
+        score: 2,
+      },
     ],
     tips: ["Understand the physical meaning of the billiard ball analogy: the disturbance caused by the act of observation itself.", "Note the author's argumentative method of correcting common misunderstandings."],
     vocabNotes: ["uncertainty n. uncertainty", "momentum n. momentum", "photon n. photon", "determinism n. determinism", "indeterminate adj. indeterminate"],
@@ -490,7 +700,7 @@ Yet physicists have learned to work with uncertainty rather than against it. Qua
     source: 'builtin',
     sourceLabel: 'MIT Technology Review',
     title: 'Can Machines Think? Turing\'s Imitation Game',
-    suggestedMinutes: 8,
+    suggestedMinutes: 5,
     passage: `In 1950, Alan Turing published a paper in the journal Mind that asked, with deceptive simplicity: "Can machines think?" Rather than grappling with the philosophical quicksand of defining "thinking," Turing proposed a practical test. Place a human and a machine in separate rooms, and let an interrogator communicate with both via text. If the interrogator cannot reliably distinguish the machine from the human, the machine can be said to think. The paper was titled 'Computing Machinery and Intelligence', and it began by proposing to replace the question of whether machines can think with another question that could actually be answered. Turing was not naive about the substitution; he argued that the original question was too meaningless to deserve discussion, and that a behavioural test was the only one we could administer.
 
 This "imitation game" — now called the Turing Test — has been both enormously influential and deeply controversial. Critics argue that it conflates imitation with understanding. John Searle's famous "Chinese Room" thought experiment imagines a person who follows rules to manipulate Chinese symbols without understanding Chinese. The room produces perfect Chinese responses, but no comprehension exists inside. Searle argues that computers, however sophisticated, are merely symbol-manipulators — rooms without understanding. Searle's Chinese Room appeared in 1980, and it remains the most cited reply. Its force comes from the intuition that syntax is not semantics: rules for manipulating symbols do not, by themselves, produce understanding of what the symbols mean. Defenders of the test reply that the room as a whole might understand, or that understanding is not a single thing that a system either has or lacks.
@@ -555,6 +765,41 @@ The deepest question Turing raised may be this: if a machine's behaviour is indi
         vocabNotes: ["indistinguishable adj. impossible to tell apart", "benchmark n. a standard for comparison"],
         score: 2,
       },
+    
+      {
+        id: 'sp7-q4', kind: 'choice', stem: 'Turing\'s replacement of \'Can machines think?\' with the imitation game suggests that he',
+        options: [
+          { id: 'A', text: 'regarded thinking as a meaningless topic' },
+          { id: 'B', text: 'thought a behavioural criterion was the only workable one' },
+          { id: 'C', text: 'was confident that machines would soon think' },
+          { id: 'D', text: 'rejected the possibility of machine intelligence' },
+        ],
+        correctIds: ['B'],
+        analysis: 'The passage reports that Turing called the original question too meaningless to deserve discussion and that a behavioural test was the only one we could administer.',
+        distractors: [
+          { optionId: 'A', type: "Degree error", why: 'He called the question meaningless as posed, not the topic itself.' },
+          { optionId: 'D', type: "Opposite meaning", why: 'The whole paper is an argument for taking machine intelligence seriously.' },
+        ],
+        vocabNotes: ['imitation game n. Turing\'s test of machine intelligence', 'behavioural criterion n. a standard based on observable output'],
+        score: 2,
+      },
+      {
+        id: 'sp7-q5', kind: 'choice', stem: 'The \'Lady Lovelace objection\' is the claim that machines',
+        options: [
+          { id: 'A', text: 'cannot originate anything' },
+          { id: 'B', text: 'cannot feel pain' },
+          { id: 'C', text: 'are limited by Godel\'s theorem' },
+          { id: 'D', text: 'cannot process natural language' },
+        ],
+        correctIds: ['A'],
+        analysis: 'The passage lists the objections and identifies this one as the claim that machines can only do what they are programmed to do, that is, that they originate nothing.',
+        distractors: [
+          { optionId: 'B', type: "Misattribution", why: 'That is the consciousness objection, listed separately.' },
+          { optionId: 'C', type: "Misattribution", why: 'That is the mathematical objection, also listed separately.' },
+        ],
+        vocabNotes: ['originate v. to produce something new', 'objection n. a reason offered against a claim'],
+        score: 2,
+      },
     ],
     tips: ["Understand the structure of the philosophical debate between Turing and Searle", "Note the author's evaluation of the Turing Test: from philosophical thought experiment to engineering benchmark"],
     vocabNotes: ["imitation n. imitation", "comprehension n. understanding", "metaphysical adj. relating to metaphysics", "operational adj. relating to operation", "indistinguishable adj. impossible to tell apart"],
@@ -569,7 +814,7 @@ The deepest question Turing raised may be this: if a machine's behaviour is indi
     source: 'builtin',
     sourceLabel: 'Aeon',
     title: 'Gregory Bateson: Information as a Difference That Makes a Difference',
-    suggestedMinutes: 8,
+    suggestedMinutes: 5,
     passage: `Gregory Bateson was an anthropologist, a cybernetician, a psychiatrist, and — by his own admission — a man who thought in patterns. His most famous contribution to intellectual history is a single sentence: "Information is a difference that makes a difference." Bateson spent his life crossing boundaries: fieldwork among the Iatmul of New Guinea, studies of communication in dolphins, and a theory of schizophrenia developed with his colleagues at the Palo Alto group. He distrusted specialisation, and his writing is aphoristic, digressive and often brilliant. The sentence about difference appears throughout 'Steps to an Ecology of Mind' (1972), the collection that made his influence explicit.
 
 This deceptively simple definition resolves a problem that plagued Shannon's information theory. Shannon defined information as the reduction of uncertainty — a statistical measure of how much a message narrows the range of possible states. But this definition treats all messages equally: a random noise pattern and Shakespeare's sonnets carry the same amount of Shannon information if they are equally unpredictable. Bateson's formulation adds a crucial qualification: information must make a difference — it must change the behaviour of the receiving system. Shannon's theory deliberately excluded meaning: it measured the capacity of a channel, not the value of a message. Bateson needed the excluded part. For him, a difference became information only when it was registered by a system that could act on it, whether a mind, an organism or a machine with a purpose. The same pattern of light is noise to a stone and a signal to a beetle.
@@ -635,6 +880,41 @@ Bateson's definition also illuminates the problem of meaning in artificial intel
         vocabNotes: ["token n. token (AI term)", "capacity n. ability"],
         score: 2,
       },
+    
+      {
+        id: 'sp8-q4', kind: 'choice', stem: 'Bateson\'s definition implies that a difference in the environment becomes information only when',
+        options: [
+          { id: 'A', text: 'it is measured by a precision instrument' },
+          { id: 'B', text: 'some system is organised to respond to it' },
+          { id: 'C', text: 'it is transmitted over a communication channel' },
+          { id: 'D', text: 'it is repeated over a period of time' },
+        ],
+        correctIds: ['B'],
+        analysis: 'The thermostat example makes the point relational: the temperature difference is a fact about the room, but it becomes information because the device is built to respond to it.',
+        distractors: [
+          { optionId: 'C', type: "Misattribution", why: 'Transmission is Shannon\'s concern; Bateson\'s criterion is a response that makes a difference.' },
+          { optionId: 'D', type: "Unsupported claim", why: 'Repetition is never required in the passage.' },
+        ],
+        vocabNotes: ['relational adj. defined by a relation between things rather than by a thing alone', 'differential adj. responding differently to different inputs'],
+        score: 2,
+      },
+      {
+        id: 'sp8-q5', kind: 'choice', stem: 'The word \'aphoristic\' in the first paragraph most nearly means',
+        options: [
+          { id: 'A', text: 'expressed in short, memorable statements' },
+          { id: 'B', text: 'based on controlled experiment' },
+          { id: 'C', text: 'difficult to translate' },
+          { id: 'D', text: 'overly emotional' },
+        ],
+        correctIds: ['A'],
+        analysis: 'The sentence calls his writing aphoristic, digressive and often brilliant, and the passage opens by quoting a single sentence that became famous, which fits the sense of compressed memorable statements.',
+        distractors: [
+          { optionId: 'B', type: "Irrelevant option", why: 'Bateson was an anthropologist, but the word describes style, not method.' },
+          { optionId: 'D', type: "Concept substitution", why: 'Compression is not the same as emotional excess.' },
+        ],
+        vocabNotes: ['aphorism n. a short statement expressing a general truth', 'digressive adj. departing from the main subject'],
+        score: 2,
+      },
     ],
     tips: ["Understand the three layers of Bateson's definition: difference → makes a difference to the receiving system → relational", "Note how the frog/bat examples support \"information is relational\""],
     vocabNotes: ["cybernetician n. a scholar of cybernetics", "formulation n. expression", "differential adj. relating to difference", "gradient n. a gradient", "token n. token"],
@@ -649,7 +929,7 @@ Bateson's definition also illuminates the problem of meaning in artificial intel
     source: 'builtin',
     sourceLabel: 'The Economist',
     title: 'Game Theory: The Mathematics of Strategic Dilemmas',
-    suggestedMinutes: 8,
+    suggestedMinutes: 5,
     passage: `In 1950, mathematician John Nash proved that every finite game has at least one equilibrium — a set of strategies where no player can improve their outcome by unilaterally changing their own. This "Nash equilibrium" became the cornerstone of game theory, the mathematical study of strategic interaction. Nash's proof was two pages long. It appeared in 1950 in the Proceedings of the National Academy of Sciences, and it generalised an earlier result by von Neumann and Morgenstern, whose 1944 book 'Theory of Games and Economic Behavior' had founded the field. Nash showed that equilibrium did not require zero-sum conflict: it existed in any finite game, cooperative or not.
 
 Game theory begins with a deceptively simple insight: the outcome of your decision depends on what others decide. Unlike physics, where nature follows fixed laws, in a strategic environment your opponent is thinking about you thinking about them. This recursive quality — "I know that you know that I know" — is what makes game theory mathematically distinct and humanly fascinating. The recursion has a formal name: common knowledge. A fact is common knowledge when everyone knows it, everyone knows that everyone knows it, and so on without end. Strategic reasoning depends on this shared structure, which is why coordination is easy in small groups and fragile in large ones, where the chain of knowledge becomes too long to maintain.
@@ -715,6 +995,41 @@ Nash won the Nobel Prize in 1994 for his work, but his personal story — marked
         vocabNotes: ["schizophrenia n. schizophrenia", "poignant adj. evoking a keen sense of sadness"],
         score: 2,
       },
+    
+      {
+        id: 'sp9-q4', kind: 'choice', stem: 'The example of Ostrom\'s work suggests that the Prisoner\'s Dilemma',
+        options: [
+          { id: 'A', text: 'has been refuted by game theory' },
+          { id: 'B', text: 'describes a structure that institutions can alter' },
+          { id: 'C', text: 'applies only to fisheries' },
+          { id: 'D', text: 'proves that cooperation is irrational' },
+        ],
+        correctIds: ['B'],
+        analysis: 'The passage says communities often escape the dilemma when users set their own rules, monitor one another and punish free riders cheaply, and concludes that the dilemma describes a structure rather than a fate.',
+        distractors: [
+          { optionId: 'A', type: "Degree error", why: 'The structure remains; what changes is the payoffs, not the theory.' },
+          { optionId: 'D', type: "Opposite meaning", why: 'Ostrom\'s point is that cooperation can be rational under the right institutions.' },
+        ],
+        vocabNotes: ['free rider n. someone who benefits without contributing', 'institution n. a set of rules and practices that structures interaction'],
+        score: 2,
+      },
+      {
+        id: 'sp9-q5', kind: 'choice', stem: 'In the passage, \'common knowledge\' means information that',
+        options: [
+          { id: 'A', text: 'everyone knows, and everyone knows that everyone knows' },
+          { id: 'B', text: 'is taught in schools' },
+          { id: 'C', text: 'reflects the average belief of a group' },
+          { id: 'D', text: 'is true by definition' },
+        ],
+        correctIds: ['A'],
+        analysis: 'The definition is given directly: a fact is common knowledge when everyone knows it, everyone knows that everyone knows it, and so on without end.',
+        distractors: [
+          { optionId: 'B', type: "Literal misreading", why: 'The phrase is a technical term in game theory, not a reference to schooling.' },
+          { optionId: 'D', type: "Over-inference", why: 'Common knowledge can be false; the definition is about shared awareness, not truth.' },
+        ],
+        vocabNotes: ['common knowledge n. a fact known to all and known to be known to all', 'recursion n. a definition that refers to itself'],
+        score: 2,
+      },
     ],
     tips: ["Understand the core paradox of the prisoner's dilemma: individual optimum ≠ collective optimum", "Note the ironic contrast between Nash's personal experience and game theory"],
     vocabNotes: ["equilibrium n. equilibrium", "unilaterally adv. on one's own, without others", "paradoxically adv. in a contradictory manner", "poignant adj. evoking a keen sense of sadness", "counterintuitive adj. contrary to intuition"],
@@ -729,7 +1044,7 @@ Nash won the Nobel Prize in 1994 for his work, but his personal story — marked
     source: 'builtin',
     sourceLabel: 'Nature',
     title: 'What is Life? Schrödinger and the Physics of Biology',
-    suggestedMinutes: 8,
+    suggestedMinutes: 5,
     passage: `In 1944, Erwin Schrödinger — the physicist famous for his thought experiment involving a cat — published a slim book called "What is Life?" The book asked a question that physics had never seriously addressed: how do living organisms defy the second law of thermodynamics? Schrodinger delivered the ideas as public lectures at Trinity College Dublin in 1943, under the auspices of the Institute for Advanced Studies. The book that followed was short, non-technical and addressed to a general audience. It sold modestly at the time and became one of the most consequential scientific books of the century.
 
 The second law states that entropy — disorder — always increases in closed systems. A hot cup of coffee cools to room temperature; a sandcastle erodes into flat beach. Yet living things maintain exquisite order: DNA replicates with extraordinary fidelity, cells organise into tissues, organisms grow and reproduce. How can biology be so orderly when physics insists on disorder? The apparent contradiction is resolved by noticing the word closed. The second law applies to isolated systems, and a living organism is not isolated. It maintains its internal order at the expense of its surroundings, exporting entropy in the form of heat and waste. A cell is a local exception that pays for its order with interest.
@@ -796,6 +1111,41 @@ Schrödinger also predicted that the gene must be an "aperiodic crystal" — a m
         vocabNotes: ["electrifying adj. thrilling, exciting", "interdisciplinary adj. involving multiple disciplines"],
         score: 2,
       },
+    
+      {
+        id: 'sp10-q4', kind: 'choice', stem: 'Schrodinger\'s image of order that \'pays for its order with interest\' implies that',
+        options: [
+          { id: 'A', text: 'order is maintained by importing free energy and exporting entropy' },
+          { id: 'B', text: 'cells can violate the second law' },
+          { id: 'C', text: 'order costs nothing once it is established' },
+          { id: 'D', text: 'life is a closed system' },
+        ],
+        correctIds: ['A'],
+        analysis: 'The passage explains that an organism maintains internal order at the expense of its surroundings, exporting entropy as heat and waste; the debt metaphor captures that cost.',
+        distractors: [
+          { optionId: 'B', type: "Opposite meaning", why: 'The passage insists that living things do not violate physical law.' },
+          { optionId: 'D', type: "Opposite meaning", why: 'The whole argument depends on organisms being open systems.' },
+        ],
+        vocabNotes: ['negentropy n. negative entropy; order maintained by exporting disorder', 'open system n. a system that exchanges matter and energy with its surroundings'],
+        score: 2,
+      },
+      {
+        id: 'sp10-q5', kind: 'choice', stem: 'The word \'aperiodic\' is used to describe a structure that',
+        options: [
+          { id: 'A', text: 'repeats at irregular intervals' },
+          { id: 'B', text: 'does not repeat, and can therefore carry a code' },
+          { id: 'C', text: 'is physically unstable' },
+          { id: 'D', text: 'has no material form' },
+        ],
+        correctIds: ['B'],
+        analysis: 'Schrodinger predicted a molecule regular enough to be stable and irregular enough to encode information; a repeating crystal cannot carry a message because every position is predictable.',
+        distractors: [
+          { optionId: 'A', type: "Literal misreading", why: '\'Aperiodic\' means not periodic at all, not periodic at odd intervals.' },
+          { optionId: 'D', type: "Concept substitution", why: 'The crystal is physical; its information is carried by its pattern.' },
+        ],
+        vocabNotes: ['aperiodic adj. not repeating in a regular pattern', 'encode v. to carry information in a structure'],
+        score: 2,
+      },
     ],
     tips: ["Understand Schrödinger's core analogy: life = a locally ordered system that counteracts entropy increase", "Note the predictive power of the aperiodic crystal concept for the discovery of DNA"],
     vocabNotes: ["entropy n. entropy", "negentropy n. negative entropy", "aperiodic adj. not periodic", "fidelity n. faithfulness", "electrifying adj. thrilling, exciting"],
@@ -810,7 +1160,7 @@ Schrödinger also predicted that the gene must be an "aperiodic crystal" — a m
     source: 'builtin',
     sourceLabel: 'Stanford Encyclopedia Review',
     title: 'Popper\'s Falsification: Science That Cannot Be Wrong Is Not Science',
-    suggestedMinutes: 8,
+    suggestedMinutes: 5,
     passage: `Karl Popper was troubled by a simple question: what distinguishes science from non-science? The logical positivists had answered: science is verified by observation. But Popper noticed that almost any theory can be "verified" by selectively choosing evidence. Freudian psychoanalysis, for instance, could explain any human behaviour — aggression confirmed the death drive, kindness confirmed sublimation, and neither could ever be disproved. Popper's book, 'Logik der Forschung', appeared in German in 1934 and in English only in 1959, as 'The Logic of Scientific Discovery'. Its target was the Vienna Circle, whose verificationism he had once admired. He later said that the decisive experience was not philosophy but politics: the confidence of Marxists and psychoanalysts, who could explain any outcome, struck him as a form of unfalsifiable faith.
 
 Popper's radical answer was falsification. A theory is scientific not if it can be confirmed but if it can be refuted. Einstein's general relativity was scientific because it made specific, risky predictions — light would bend by a precise amount during a solar eclipse — that could have been proved wrong. When Arthur Eddington observed the predicted bending in 1919, the theory survived its most dangerous test. Psychoanalysis, by contrast, was not scientific because no observation could contradict it. The 1919 eclipse is the canonical case. Einstein's theory predicted a specific deflection of starlight; Newtonian gravity predicted half as much. Eddington's expedition measured the larger value, and the result made Einstein famous. Popper was struck less by the confirmation than by the risk: the theory had staked its credibility on a number, and the number could have come out wrong.
@@ -875,6 +1225,41 @@ Popper's most unsettling conclusion is that scientific knowledge is always provi
         vocabNotes: ["provisional adj. temporary", "refutation n. refutation, falsification"],
         score: 2,
       },
+    
+      {
+        id: 'sp11-q4', kind: 'choice', stem: 'Popper\'s account implies that a theory which no conceivable observation could refute is',
+        options: [
+          { id: 'A', text: 'probably true' },
+          { id: 'B', text: 'not scientific' },
+          { id: 'C', text: 'more general than scientific theories' },
+          { id: 'D', text: 'experimentally confirmed' },
+        ],
+        correctIds: ['B'],
+        analysis: 'Falsifiability is Popper\'s criterion of demarcation: a claim that nothing could contradict is, on his account, outside science.',
+        distractors: [
+          { optionId: 'A', type: "Over-inference", why: 'Unfalsifiability says nothing about truth; it concerns the status of the claim.' },
+          { optionId: 'C', type: "Concept substitution", why: 'Generality is not the issue; the absence of a possible refutation is.' },
+        ],
+        vocabNotes: ['falsifiability n. the property of being able to be shown false', 'demarcation n. the boundary between science and non-science'],
+        score: 2,
+      },
+      {
+        id: 'sp11-q5', kind: 'choice', stem: 'The Duhem-Quine thesis is introduced to explain why',
+        options: [
+          { id: 'A', text: 'a failed prediction does not by itself identify the guilty assumption' },
+          { id: 'B', text: 'experiments are always reliable' },
+          { id: 'C', text: 'theories are never tested' },
+          { id: 'D', text: 'scientists routinely ignore evidence' },
+        ],
+        correctIds: ['A'],
+        analysis: 'The passage says a theory is tested together with auxiliary assumptions, so when a prediction fails something in the network is wrong but which part is not determined.',
+        distractors: [
+          { optionId: 'B', type: "Opposite meaning", why: 'The thesis concerns the difficulty of isolating error, not the reliability of instruments.' },
+          { optionId: 'D', type: "Over-inference", why: 'Scientists do revise theories; the point is that the revision requires a judgement.' },
+        ],
+        vocabNotes: ['auxiliary hypothesis n. an additional assumption needed to derive a prediction', 'network n. a set of interconnected claims'],
+        score: 2,
+      },
     ],
     tips: ["Understand Popper's core distinction: falsifiable vs unfalsifiable", "Note the author's argument expands from logic → history → everyday application"],
     vocabNotes: ["falsification n. falsification", "demarcation n. demarcation", "heuristic n. heuristic", "provisional adj. temporary", "refutation n. refutation"],
@@ -889,7 +1274,7 @@ Popper's most unsettling conclusion is that scientific knowledge is always provi
     source: 'builtin',
     sourceLabel: 'The Guardian',
     title: 'McLuhan: The Medium Is the Message',
-    suggestedMinutes: 8,
+    suggestedMinutes: 5,
     passage: `When Marshall McLuhan declared that "the medium is the message" in 1964, most people thought he was being provocative for its own sake. Television, they assumed, was simply a delivery system for content — what mattered was the programme, not the box. McLuhan insisted this was exactly wrong. McLuhan was a Canadian professor of English literature, not a sociologist, and his method was closer to collage than to argument. 'Understanding Media' (1964) is a collection of probes, puns and assertions rather than a systematic treatise. Its style was part of its message: McLuhan wrote in the medium he was analysing, and he expected readers to complete the fragments.
 
 His argument was deceptively simple: the medium through which information travels shapes human consciousness more profoundly than the information itself. The printing press did not merely deliver books; it created the habit of linear, sequential thinking that defined modernity. Television did not merely broadcast news; it restructured attention spans, political discourse, and the boundary between public and private life. The content of any medium, McLuhan argued, is always another medium — the content of writing is speech, the content of print is writing, the content of the internet is everything that came before. The printing press example is the historical core of the argument. Print standardised spelling, fixed texts, and made possible the private, silent reading that underpins both science and the novel. It also created the idea of an author as owner of a text, a concept that made little sense in a manuscript culture of copying and commentary.
@@ -954,6 +1339,41 @@ McLuhan's ideas, once dismissed as academic provocation, have become essential v
         vocabNotes: ["participation n. involvement", "paradoxically adv. in a contradictory manner"],
         score: 2,
       },
+    
+      {
+        id: 'sp12-q4', kind: 'choice', stem: 'McLuhan\'s claim that \'the content of any medium is always another medium\' suggests that',
+        options: [
+          { id: 'A', text: 'media have no content at all' },
+          { id: 'B', text: 'to understand a medium, one should look at the earlier medium it contains' },
+          { id: 'C', text: 'television is superior to print' },
+          { id: 'D', text: 'content matters more than form' },
+        ],
+        correctIds: ['B'],
+        analysis: 'The examples run writing into speech, print into writing, and the internet into everything before it: each new medium takes an older one as its content, which is where its effects should be sought.',
+        distractors: [
+          { optionId: 'A', type: "Degree error", why: 'The claim is not that content is absent, but that it is always another medium.' },
+          { optionId: 'D', type: "Opposite meaning", why: 'The whole argument reverses the usual priority of content over form.' },
+        ],
+        vocabNotes: ['medium n. a channel through which communication takes place', 'content n. what is carried by a medium'],
+        score: 2,
+      },
+      {
+        id: 'sp12-q5', kind: 'choice', stem: 'The word \'probes\' in the first paragraph suggests that McLuhan\'s writing is',
+        options: [
+          { id: 'A', text: 'systematic and exhaustive' },
+          { id: 'B', text: 'exploratory rather than conclusive' },
+          { id: 'C', text: 'statistical in method' },
+          { id: 'D', text: 'autobiographical' },
+        ],
+        correctIds: ['B'],
+        analysis: 'The passage says his method was closer to collage than to argument and that he expected readers to complete the fragments; probes are exploratory attempts, not finished proofs.',
+        distractors: [
+          { optionId: 'A', type: "Opposite meaning", why: 'Collage and fragments are the opposite of systematic exposition.' },
+          { optionId: 'C', type: "Irrelevant option", why: 'No statistical method appears anywhere in the passage.' },
+        ],
+        vocabNotes: ['probe n. an exploratory attempt to test an idea', 'collage n. a composition made by assembling fragments'],
+        score: 2,
+      },
     ],
     tips: ["Understand McLuhan's core metaphor: media ≠ container, but shaping force", "Note that the definition of hot/cool media is counterintuitive"],
     vocabNotes: ["medium n. medium", "discourse n. discourse", "tribal adj. relating to a tribe", "utopia n. an ideal society", "participation n. involvement"],
@@ -968,7 +1388,7 @@ McLuhan's ideas, once dismissed as academic provocation, have become essential v
     source: 'builtin',
     sourceLabel: 'The New York Review of Books',
     title: 'The Panopticon: Foucault on Surveillance and Power',
-    suggestedMinutes: 8,
+    suggestedMinutes: 5,
     passage: `In 1785, the philosopher Jeremy Bentham designed a prison called the Panopticon: a circular building with cells arranged around a central watchtower. Every inmate could be observed at any moment, but no inmate could know whether they were being watched at any given moment. The genius of the design was that surveillance became self-enforcing — prisoners, uncertain of the watcher's gaze, would regulate their own behaviour. Bentham's design was never fully built in his lifetime, though a version was constructed at Millbank and later at Presidio Modelo in Cuba. Its logic was industrial: a workshop, a school, a hospital and a prison could all be organised around the same principle of central inspection. Bentham called it a mill for grinding rogues honest. The building was never a prison only; the same geometry was adapted for schools and factories, which is precisely why Foucault found it suggestive.
 
 Michel Foucault seized upon Bentham's design as a metaphor for modern power. In "Discipline and Punish" (1975), he argued that the Panopticon represented a fundamental shift in how power operates. Pre-modern power was spectacular: public executions, chain gangs, visible displays of sovereign authority. Modern power, by contrast, is disciplinary: it operates through internalised surveillance, routine examination, and the constant possibility of being watched. Foucault's argument was that the Panopticon was less a building than a diagram of a new kind of power. Sovereign power was exercised in bursts, the execution, the tax, the war, and was visible in its exercise. Disciplinary power is continuous, quiet and productive: it does not take life but shapes it, measuring, ranking and correcting.
@@ -1033,6 +1453,41 @@ Foucault's insight was that the most effective power is the kind you don't notic
         vocabNotes: ["curate v. to curate", "algorithmic adj. algorithmic"],
         score: 2,
       },
+    
+      {
+        id: 'sp13-q4', kind: 'choice', stem: 'Foucault\'s account implies that disciplinary power is effective because',
+        options: [
+          { id: 'A', text: 'it is exercised openly and violently' },
+          { id: 'B', text: 'its subjects internalise the possibility of being watched' },
+          { id: 'C', text: 'it relies on a single central tower' },
+          { id: 'D', text: 'it is resisted by institutions' },
+        ],
+        correctIds: ['B'],
+        analysis: 'The passage says power operates through internalised surveillance and the constant possibility of being watched, and the final line calls the most effective power the kind you enforce upon yourself.',
+        distractors: [
+          { optionId: 'A', type: "Opposite meaning", why: 'That describes pre-modern sovereign power, which the passage contrasts with discipline.' },
+          { optionId: 'C', type: "Concept substitution", why: 'The tower is a device for producing uncertainty; the mechanism is internalisation.' },
+        ],
+        vocabNotes: ['internalise v. to adopt a standard as one\'s own', 'surveillance n. close observation of people'],
+        score: 2,
+      },
+      {
+        id: 'sp13-q5', kind: 'choice', stem: 'In the passage, \'normalisation\' refers to',
+        options: [
+          { id: 'A', text: 'the establishment of a standard against which deviation is measured' },
+          { id: 'B', text: 'the return of institutions to private ownership' },
+          { id: 'C', text: 'the homogenisation of language' },
+          { id: 'D', text: 'the abolition of examinations' },
+        ],
+        correctIds: ['A'],
+        analysis: 'The passage defines it as the establishment of a standard against which deviation becomes visible and correctable, with the examination as its ritual.',
+        distractors: [
+          { optionId: 'B', type: "Irrelevant option", why: 'Ownership is not discussed; the term concerns measurement and correction.' },
+          { optionId: 'D', type: "Opposite meaning", why: 'The examination is the ritual through which normalisation operates.' },
+        ],
+        vocabNotes: ['normalisation n. the process of making behaviour conform to a standard', 'deviation n. a departure from an expected norm'],
+        score: 2,
+      },
     ],
     tips: ["Understand Foucault's core distinction: pre-modern power = display, modern power = internalized surveillance", "Note the extension of panopticon logic into the digital age"],
     vocabNotes: ["panopticon n. panopticon", "disciplinary adj. disciplinary", "surveillance n. surveillance", "normalise v. to normalize", "internalise v. to internalize"],
@@ -1047,7 +1502,7 @@ Foucault's insight was that the most effective power is the kind you don't notic
     source: 'builtin',
     sourceLabel: 'Aeon',
     title: 'Heidegger and the Question Concerning Technology',
-    suggestedMinutes: 8,
+    suggestedMinutes: 5,
     passage: `Martin Heidegger's 1954 essay "The Question Concerning Technology" is one of the most influential — and most misunderstood — philosophical texts about technology. It is not, as many assume, an attack on machines. It is an investigation into what technology reveals about the nature of Being itself. Heidegger wrote the essay in 1953 and published it in 1954, in the aftermath of the war and in the shadow of his own political compromise. His concern was not gadgets but the way modern technology reveals the world: as a collection of resources awaiting use. The essay is difficult, and its difficulty is deliberate, because Heidegger thought that ordinary language was itself shaped by the technological way of seeing.
 
 Heidegger begins with a distinction between ancient and modern technology. A windmill, he notes, works with the wind — it harnesses a natural force without exhausting it. A hydroelectric dam, by contrast, transforms the Rhine River into a standing reserve of energy: the river ceases to be a river and becomes a power source. This transformation, Heidegger argues, is not merely technical but ontological — it changes what the river is. The Rhine example is the essay's most quoted passage. The dam does not merely use the river; it redefines it as a store of energy, and the river's other meanings, as landscape, as route, as legend, become invisible. Heidegger contrasted this with the peasant's windmill, which lets the wind blow while it works. The contrast has been criticised as romantic, but its analytical point stands: technologies disclose some properties and conceal others.
@@ -1112,6 +1567,41 @@ Heidegger's essay remains a touchstone for philosophers of technology, who conti
         vocabNotes: ["antidote n. antidote", "touchstone n. touchstone"],
         score: 2,
       },
+    
+      {
+        id: 'sp14-q4', kind: 'choice', stem: 'Heidegger\'s contrast between the windmill and the dam is meant to show that',
+        options: [
+          { id: 'A', text: 'older technologies were more efficient' },
+          { id: 'B', text: 'different technologies disclose the world in different ways' },
+          { id: 'C', text: 'dams are inherently immoral' },
+          { id: 'D', text: 'wind power should replace hydroelectric power' },
+        ],
+        correctIds: ['B'],
+        analysis: 'The passage says the contrast is analytical rather than nostalgic: technologies disclose some properties and conceal others, and the dam redefines the river as a store of energy.',
+        distractors: [
+          { optionId: 'A', type: "Irrelevant option", why: 'Efficiency is not the axis of the comparison; disclosure is.' },
+          { optionId: 'D', type: "Over-specific claim", why: 'Heidegger offers no policy recommendation about energy sources.' },
+        ],
+        vocabNotes: ['disclose v. to reveal or make accessible', 'enframing n. Heidegger\'s term for the way technology orders the world as resource'],
+        score: 2,
+      },
+      {
+        id: 'sp14-q5', kind: 'choice', stem: 'The term \'standing reserve\' describes',
+        options: [
+          { id: 'A', text: 'resources held in readiness for use' },
+          { id: 'B', text: 'a military garrison' },
+          { id: 'C', text: 'energy stored in batteries' },
+          { id: 'D', text: 'a philosophical archive' },
+        ],
+        correctIds: ['A'],
+        analysis: 'The passage says modern technology enframes the world as standing reserve: a forest becomes timber, a mountain becomes ore, a river becomes electricity, all ordered and available.',
+        distractors: [
+          { optionId: 'B', type: "Literal misreading", why: 'The phrase is a translation of a technical term, not a description of troops.' },
+          { optionId: 'C', type: "Concept substitution", why: 'The reserve is a way of regarding things, not a physical store.' },
+        ],
+        vocabNotes: ['standing reserve n. Heidegger\'s Bestand: things regarded as available resources', 'ontological adj. concerning the nature of what exists'],
+        score: 2,
+      },
     ],
     tips: ["Understand Heidegger's core distinction: ancient technology = cooperation, modern technology = enframing", "Note that \"enframing\" is not a physical frame, but an ontological framing"],
     vocabNotes: ["ontological adj. ontological", "enframing n. enframing", "standing reserve n. standing reserve", "releasement n. releasement", "touchstone n. touchstone"],
@@ -1126,7 +1616,7 @@ Heidegger's essay remains a touchstone for philosophers of technology, who conti
     source: 'builtin',
     sourceLabel: 'The New Yorker',
     title: 'Hannah Arendt: The Banality of Evil',
-    suggestedMinutes: 8,
+    suggestedMinutes: 5,
     passage: `In 1961, Hannah Arendt travelled to Jerusalem to report on the trial of Adolf Eichmann, the Nazi bureaucrat who had organised the logistics of the Holocaust. What she found shocked her — not because Eichmann was a monster, but because he was not one. He was, she concluded, terrifyingly ordinary. The trial took place in 1961 in a glass booth in a Jerusalem courtroom, and Arendt covered it for The New Yorker. Eichmann had been captured in Argentina by Israeli agents the previous year. The phrase that became the essay's title belongs to the report's final pages, and it was meant as a description of a phenomenon, not a verdict on a person.
 
 Arendt coined the phrase "the banality of evil" to describe what she observed. Eichmann was not a sadist or a fanatic. He was a careerist — a man who followed orders, filed reports, and worried about promotions. He spoke in clichés and bureaucratic jargon. He claimed he had never harboured anti-Semitic feelings. He was, in Arendt's memorable phrase, "terribly and terrifyingly normal." What struck her was the gap between the man and the deeds. Eichmann spoke in officialese, in office language, and repeated slogans about the Reich and the movement. He was not stupid, and he was not a fanatic; he was thoughtless in a specific, bureaucratic sense. He had stopped asking what he was doing.
@@ -1191,6 +1681,41 @@ Arendt's concept remains urgently relevant. In an age of algorithmic decision-ma
         vocabNotes: ["diffuse v. to diffuse", "totalitarianism n. totalitarianism"],
         score: 2,
       },
+    
+      {
+        id: 'sp15-q4', kind: 'choice', stem: 'Arendt\'s phrase \'the banality of evil\' is best understood as the claim that',
+        options: [
+          { id: 'A', text: 'evil is trivial' },
+          { id: 'B', text: 'ordinary people can commit extreme harm by not thinking' },
+          { id: 'C', text: 'Eichmann was insane' },
+          { id: 'D', text: 'bureaucracy is always evil' },
+        ],
+        correctIds: ['B'],
+        analysis: 'The passage is explicit that the phrase does not mean evil is trivial: the banality is in the person, and the danger is that ordinary people stop thinking and follow the rules of their system.',
+        distractors: [
+          { optionId: 'A', type: "Opposite meaning", why: 'Arendt meant the opposite: the crime is not banal, the person is.' },
+          { optionId: 'C', type: "Opposite meaning", why: 'The passage stresses that Eichmann was not a fanatic or a monster.' },
+        ],
+        vocabNotes: ['banality n. ordinariness, lack of distinction', 'thoughtlessness n. the failure to think about what one is doing'],
+        score: 2,
+      },
+      {
+        id: 'sp15-q5', kind: 'choice', stem: 'The word \'officialese\' refers to',
+        options: [
+          { id: 'A', text: 'the jargon of bureaucratic office' },
+          { id: 'B', text: 'a dialect of Hebrew' },
+          { id: 'C', text: 'legal evidence' },
+          { id: 'D', text: 'formal ceremony' },
+        ],
+        correctIds: ['A'],
+        analysis: 'The passage says Eichmann spoke in officialese, in office language, and repeated slogans; the suffix marks a style of speech, not a language.',
+        distractors: [
+          { optionId: 'B', type: "Literal misreading", why: 'The passage explains the term itself as office language.' },
+          { optionId: 'C', type: "Concept substitution", why: 'It describes a manner of speaking, not a category of evidence.' },
+        ],
+        vocabNotes: ['officialese n. the characteristic jargon of officials', 'euphemism n. an inoffensive term for something harsh'],
+        score: 2,
+      },
     ],
     tips: ["Understand Arendt's core distinction: evil does not require malice, only thoughtlessness", "Note that \"the banality of evil\" is not excusing Eichmann, but analyzing the conditions under which evil occurs"],
     vocabNotes: ["banality n. banality", "careerist n. careerist", "cliché n. cliché", "diffuse v. to diffuse", "totalitarianism n. totalitarianism"],
@@ -1205,7 +1730,7 @@ Arendt's concept remains urgently relevant. In an age of algorithmic decision-ma
     source: 'builtin',
     sourceLabel: 'London Review of Books',
     title: 'Walter Benjamin: Art in the Age of Mechanical Reproduction',
-    suggestedMinutes: 8,
+    suggestedMinutes: 5,
     passage: `In 1936, Walter Benjamin published one of the twentieth century's most influential essays: "The Work of Art in the Age of Mechanical Reproduction." His central question was deceptively simple: what happens to art when it can be copied? The essay was written in Paris in 1935 and published in 1936 in a German emigre journal in New York. Its argument was shaped by photography and film, both of which had already transformed the arts, and by the political catastrophes of the decade. Benjamin revised it several times, and the different versions differ on the question of politics and technology.
 
 Before mechanical reproduction — printing, photography, film — every artwork had a unique existence. The Mona Lisa was in one place, at one time, seen by one person at a moment. This uniqueness, Benjamin argued, gave the artwork its "aura" — a sense of distance, authority, and presence that surrounded the original like an invisible halo. The aura is easiest to understand negatively: it is what disappears when an object is copied. It includes the here and now of the original, its history, its wear, its place, and the authority that comes from that uniqueness. A relic in a cathedral has aura; a photograph of it does not. Benjamin called the aura the unique phenomenon of a distance, however close it may be.
@@ -1270,6 +1795,41 @@ On the other hand, mechanical reproduction made art available for political mani
         vocabNotes: ["manipulation n. manipulation", "spectacle n. spectacle"],
         score: 2,
       },
+    
+      {
+        id: 'sp16-q4', kind: 'choice', stem: 'Benjamin\'s notion of \'aura\' is best captured by',
+        options: [
+          { id: 'A', text: 'the market value of an artwork' },
+          { id: 'B', text: 'the authority lent by an object\'s unique place in time and space' },
+          { id: 'C', text: 'the technical quality of a reproduction' },
+          { id: 'D', text: 'the emotional response of a viewer' },
+        ],
+        correctIds: ['B'],
+        analysis: 'The passage defines the aura negatively as what disappears when an object is copied, and positively as the here and now of the original, its history, its wear and its place.',
+        distractors: [
+          { optionId: 'A', type: "Concept substitution", why: 'Price is a market fact; aura is about uniqueness and its authority.' },
+          { optionId: 'D', type: "Over-inference", why: 'The aura belongs to the object\'s presence, not to a viewer\'s feelings.' },
+        ],
+        vocabNotes: ['aura n. the authority of an original\'s unique presence', 'reproduction n. a copy made by technical means'],
+        score: 2,
+      },
+      {
+        id: 'sp16-q5', kind: 'choice', stem: 'In the passage, \'distraction\' is used to describe',
+        options: [
+          { id: 'A', text: 'a failure of attention' },
+          { id: 'B', text: 'a mode of collective, habitual attention' },
+          { id: 'C', text: 'political propaganda' },
+          { id: 'D', text: 'the loss of memory' },
+        ],
+        correctIds: ['B'],
+        analysis: 'The passage warns that the word is easy to misread: Benjamin did not mean inattention but a different mode, habitual and collective, compared to the way architecture is absorbed by use.',
+        distractors: [
+          { optionId: 'A', type: "Surface reading", why: 'The passage explicitly denies that the term means inattentiveness.' },
+          { optionId: 'C', type: "Misattribution", why: 'Propaganda belongs to the closing discussion of politics, not to the term itself.' },
+        ],
+        vocabNotes: ['distraction n. a mode of dispersed, habitual attention', 'habitual adj. done by repeated use rather than deliberate focus'],
+        score: 2,
+      },
     ],
     tips: ["Understand Benjamin's core distinction: aura (original) vs reproduction (de-ritualization)", "Note \"political ambiguity\" — the same technology can both democratize and be manipulated"],
     vocabNotes: ["aura n. aura", "ubiquitous adj. ubiquitous", "aestheticise v. to aestheticize", "spectacle n. spectacle", "manipulation n. manipulation"],
@@ -1284,7 +1844,7 @@ On the other hand, mechanical reproduction made art available for political mani
     source: 'builtin',
     sourceLabel: 'Philosophy Now',
     title: 'Zhuangzi\'s Butterfly: Philosophy of Mind',
-    suggestedMinutes: 8,
+    suggestedMinutes: 5,
     passage: `The most famous passage in the Zhuangzi — one of the foundational texts of Chinese philosophy — is disarmingly brief: "Once Zhuangzi dreamt he was a butterfly, a butterfly flitting and fluttering around, happy with himself and doing as he pleased. He didn't know he was Zhuangzi. Suddenly he woke up and there he was, solid and unmistakable Zhuangzi. But he didn't know if he was Zhuangzi who had dreamt he was a butterfly, or a butterfly dreaming he was Zhuangzi." The passage comes from the second chapter of the Zhuangzi, 'Discussion on Making All Things Equal', one of the most playful and least systematic texts in the classical Chinese canon. The butterfly is not presented as a paradox to be solved but as an experience to be honoured: a moment of uncertainty that the text refuses to resolve. The chapter's Chinese title, Qiwulun, is usually rendered as the equality of things and opinions, and the butterfly story is its most famous illustration of that equality.
 
 This parable, written around the fourth century BCE, anticipates questions that Western philosophy would not seriously address for two millennia. It is, on one reading, about the problem of other minds: how can we know that our experience of being conscious is not an illusion? Descartes would ask a similar question in 1641 — "How do I know I am not dreaming?" — but Zhuangzi goes further. Descartes concluded that he could be certain of his own existence (cogito ergo sum); Zhuangzi offers no such certainty. The comparison with Descartes is instructive but imperfect. Descartes used doubt as a tool to reach certainty; Zhuangzi uses it to loosen the grip of certainty. The Zhuangzi's method is literary and ironic, telling stories that undermine the teller, and its aim is not a proof but a change in how one lives with uncertainty.
@@ -1349,6 +1909,41 @@ Zhuangzi's genius was to present these insights not as abstract arguments but as
         vocabNotes: ["anatta n. anatta (Buddhist term)", "transparent adj. transparent"],
         score: 2,
       },
+    
+      {
+        id: 'sp17-q4', kind: 'choice', stem: 'The author\'s comparison of Zhuangzi with Descartes suggests that',
+        options: [
+          { id: 'A', text: 'both sought certainty through doubt' },
+          { id: 'B', text: 'they use doubt for opposite purposes: one to secure certainty, the other to loosen it' },
+          { id: 'C', text: 'Descartes was influenced by Daoism' },
+          { id: 'D', text: 'Zhuangzi anticipated modern physics' },
+        ],
+        correctIds: ['B'],
+        analysis: 'The passage says Descartes used doubt as a tool to reach certainty while Zhuangzi uses it to loosen the grip of certainty, and that the Zhuangzi refuses to resolve the question.',
+        distractors: [
+          { optionId: 'A', type: "Degree error", why: 'The comparison turns on a difference, not a shared aim.' },
+          { optionId: 'C', type: "Unsupported claim", why: 'No influence is claimed; the two are compared for contrast.' },
+        ],
+        vocabNotes: ['scepticism n. the attitude of doubting claims to knowledge', 'cogito n. Descartes\' \'I think\', the basis of his certainty'],
+        score: 2,
+      },
+      {
+        id: 'sp17-q5', kind: 'choice', stem: 'The word \'provisional\' in the third paragraph most nearly means',
+        options: [
+          { id: 'A', text: 'temporary and subject to revision' },
+          { id: 'B', text: 'legally binding' },
+          { id: 'C', text: 'carefully measured' },
+          { id: 'D', text: 'traditionally accepted' },
+        ],
+        correctIds: ['A'],
+        analysis: 'The sentence says the boundaries between kinds are provisional, in contrast with the fixed distinctions the passage is questioning.',
+        distractors: [
+          { optionId: 'B', type: "Literal misreading", why: 'The legal sense does not fit a discussion of species boundaries.' },
+          { optionId: 'D', type: "Opposite meaning", why: 'Provisional means open to revision, not settled by tradition.' },
+        ],
+        vocabNotes: ['provisional adj. temporary, subject to later change', 'boundary n. a dividing line between categories'],
+        score: 2,
+      },
     ],
     tips: ["Understand the core difference between Zhuangzi and Descartes: Descartes found certainty, Zhuangzi did not", "Note the core view of modern philosophy of mind that \"the self is not a substance, but a process\""],
     vocabNotes: ["anticipate v. to anticipate", "millennia n. millennia", "anatta n. anatta", "cogito ergo sum I think, therefore I am", "transparent adj. transparent"],
@@ -1363,7 +1958,7 @@ Zhuangzi's genius was to present these insights not as abstract arguments but as
     source: 'builtin',
     sourceLabel: 'BBC Culture',
     title: 'The Ship of Theseus: What Makes You You?',
-    suggestedMinutes: 8,
+    suggestedMinutes: 5,
     passage: `The Ship of Theseus is one of the oldest thought experiments in Western philosophy. Plutarch, writing in the first century CE, told the story of a ship preserved by the Athenians as a memorial to their hero Theseus. Over the years, as its wooden planks rotted, each was replaced with new timber. Eventually, every original piece had been swapped out. The question: was it still the same ship? Plutarch's account is brief, and he reports the puzzle rather than solving it. The Athenians kept the ship as a relic, replacing decayed timber so that it could remain on display, a practice that turned the memorial into a process. The philosophical question is whether the practice preserved the ship or merely its shape.
 
 The problem deepens when Plutarch adds a twist: what if someone collected all the old, discarded planks and reassembled them into a ship? Which one is the "real" Ship of Theseus — the one in the harbour, or the one made from the original parts? Hobbes took up the puzzle in 'Leviathan' and drew a political moral: if the ship can be rebuilt from old planks, then identity is a matter of convention rather than substance. His answer, roughly, is that the ship is whatever the community agrees to call the ship. Identity becomes a social fact, not a physical one. The puzzle has a legal analogue: courts routinely decide whether a rebuilt or renamed entity is the same legal person, and they rely on continuity of purpose rather than continuity of matter.
@@ -1428,6 +2023,41 @@ Derek Parfit, perhaps the most important philosopher of personal identity in the
         vocabNotes: ["metaphysically adv. metaphysically", "continuity n. continuity"],
         score: 2,
       },
+    
+      {
+        id: 'sp18-q4', kind: 'choice', stem: 'Parfit\'s conclusion implies that',
+        options: [
+          { id: 'A', text: 'personal identity is a matter of degree of psychological continuity' },
+          { id: 'B', text: 'identity is determined by the body' },
+          { id: 'C', text: 'memory is irrelevant to survival' },
+          { id: 'D', text: 'the puzzle has no solution' },
+        ],
+        correctIds: ['A'],
+        analysis: 'The passage says Parfit held that there is no deep fact about sameness, only psychological continuity and connectedness, which come in degrees, and that identity is not what matters.',
+        distractors: [
+          { optionId: 'B', type: "Opposite meaning", why: 'Parfit\'s view is the opposite of bodily identity.' },
+          { optionId: 'C', type: "Over-inference", why: 'He keeps psychological continuity; he denies that it amounts to strict identity.' },
+        ],
+        vocabNotes: ['psychological continuity n. the connectedness of memories and traits over time', 'degrees n. levels of a property rather than all-or-nothing'],
+        score: 2,
+      },
+      {
+        id: 'sp18-q5', kind: 'choice', stem: 'The \'brave officer paradox\' is used to show that',
+        options: [
+          { id: 'A', text: 'memory is unreliable' },
+          { id: 'B', text: 'the memory criterion can conflict with itself across a life' },
+          { id: 'C', text: 'soldiers age faster than civilians' },
+          { id: 'D', text: 'identity is a legal fiction' },
+        ],
+        correctIds: ['B'],
+        analysis: 'The passage presents Reid\'s objection: the officer remembers his boyhood but not his later deeds, so on Locke\'s criterion he would be both the same and not the same as the boy.',
+        distractors: [
+          { optionId: 'A', type: "Over-inference", why: 'The paradox is about the criterion\'s consistency, not about memory\'s accuracy.' },
+          { optionId: 'D', type: "Unsupported claim", why: 'Legal fictions are mentioned elsewhere; the paradox concerns metaphysical identity.' },
+        ],
+        vocabNotes: ['criterion n. a standard by which something is judged', 'paradox n. a case that yields contradictory conclusions'],
+        score: 2,
+      },
     ],
     tips: ["Understand Parfit's core distinction: identity vs survival.", "Note the two-layer dilemma of the thought experiment: the replaced ship vs the reassembled ship."],
     vocabNotes: ["plank n. a plank", "persist v. to continue to exist", "amnesia n. amnesia", "continuity n. continuity", "metaphysically adv. metaphysically"],
@@ -1442,7 +2072,7 @@ Derek Parfit, perhaps the most important philosopher of personal identity in the
     source: 'builtin',
     sourceLabel: 'Nautilus',
     title: 'Thomas Bayes: Reasoning Under Uncertainty',
-    suggestedMinutes: 8,
+    suggestedMinutes: 5,
     passage: `Thomas Bayes was an eighteenth-century English minister whose most famous work was published after his death. His essay, "An Essay towards solving a Problem in the Doctrine of Chances," introduced a formula that would eventually reshape statistics, artificial intelligence, and our understanding of rational thought itself. Bayes never published the essay himself. It was found among his papers and communicated to the Royal Society by his friend Richard Price in 1763. The theorem's modern form, and much of its early development, came independently from Pierre-Simon Laplace, who used it to estimate the masses of planets and the reliability of testimony.
 
 Bayes' theorem addresses a simple but profound problem: how should we update our beliefs when we encounter new evidence? The formula is elegant: the probability of a hypothesis given the evidence equals the probability of the evidence given the hypothesis, multiplied by the prior probability of the hypothesis, divided by the total probability of the evidence. In symbols: P(H|E) = P(E|H) × P(H) / P(E). The formula is a consequence of the definition of conditional probability, and it is simple enough to derive in a few lines. Its difficulty is not mathematical but conceptual: it requires that prior probabilities be assigned, and there is no universally accepted rule for doing so. That requirement is the source of both its power and its controversy.
@@ -1509,6 +2139,41 @@ Bayes' theorem was largely ignored for two centuries. Today, it powers spam filt
         vocabNotes: ["reinterpret v. to reinterpret", "counter-evidence n. counter-evidence"],
         score: 2,
       },
+    
+      {
+        id: 'sp19-q4', kind: 'choice', stem: 'The medical-test example implies that a positive result on a highly accurate test',
+        options: [
+          { id: 'A', text: 'guarantees that the disease is present' },
+          { id: 'B', text: 'may still leave the disease unlikely if its base rate is very low' },
+          { id: 'C', text: 'is meaningless' },
+          { id: 'D', text: 'should be ignored' },
+        ],
+        correctIds: ['B'],
+        analysis: 'The passage shows that when a disease affects one in ten thousand, a 99 per cent accurate positive result still leaves the actual probability below one per cent; the prior matters.',
+        distractors: [
+          { optionId: 'A', type: "Opposite meaning", why: 'The example is designed to refute exactly that intuition.' },
+          { optionId: 'C', type: "Degree error", why: 'The result is informative; it is simply weaker than it seems.' },
+        ],
+        vocabNotes: ['base rate n. the prevalence of a condition in a population', 'false positive n. a positive result in the absence of the condition'],
+        score: 2,
+      },
+      {
+        id: 'sp19-q5', kind: 'choice', stem: 'In Bayesian reasoning, the \'prior\' refers to',
+        options: [
+          { id: 'A', text: 'the probability assigned before seeing the evidence' },
+          { id: 'B', text: 'the evidence collected first' },
+          { id: 'C', text: 'the accuracy of the test' },
+          { id: 'D', text: 'the final conclusion' },
+        ],
+        correctIds: ['A'],
+        analysis: 'The passage defines it as the probability you assign to a hypothesis before seeing the evidence, which the evidence then revises.',
+        distractors: [
+          { optionId: 'B', type: "Concept substitution", why: 'The prior is a belief, not a piece of evidence.' },
+          { optionId: 'D', type: "Opposite meaning", why: 'The posterior, not the prior, is the revised conclusion.' },
+        ],
+        vocabNotes: ['prior n. a probability held before new evidence', 'posterior n. the revised probability after evidence'],
+        score: 2,
+      },
     ],
     tips: ["Understand the core of the Bayesian formula: P(H|E) = P(E|H) × P(H) / P(E).", "Note the dual nature of the prior: it is both the starting point of rationality and a possible source of bias."],
     vocabNotes: ["prior n. prior", "posterior n. posterior", "base rate n. base rate", "diagnostics n. diagnostics", "reinterpret v. to reinterpret"],
@@ -1523,7 +2188,7 @@ Bayes' theorem was largely ignored for two centuries. Today, it powers spam filt
     source: 'builtin',
     sourceLabel: 'Financial Times',
     title: 'The Black Swan: Nassim Taleb on the Limits of Prediction',
-    suggestedMinutes: 8,
+    suggestedMinutes: 5,
     passage: `For centuries, Europeans believed that all swans were white. It was a certainty grounded in millennia of observation — every swan ever recorded was white. Then, in 1697, Dutch explorers discovered black swans in Australia. A single observation destroyed a universal claim. The black swan was already a Latin proverb, used to describe something presumed not to exist. The Dutch explorer Willem de Vlamingh is usually credited with the 1697 sighting in Western Australia, and the birds became evidence that a universal claim had been too confidently made.
 
 Nassim Nicholas Taleb borrowed this image for his 2007 book "The Black Swan," which argues that history is dominated by rare, unpredictable events that we rationalise only after they occur. The fall of the Berlin Wall, the rise of the internet, the 2008 financial crisis — all were "black swans": events that were extreme outliers, carried massive impact, and were retrospectively explained as inevitable. Taleb's book appeared in 2007, a year before the crisis that made its argument famous. He had been arguing for years that financial models underestimated tail risk, and the crisis gave his critique an audience. The book's success owes as much to timing as to originality: the ideas were in the air, but Taleb packaged them for a general reader.
@@ -1588,6 +2253,41 @@ Taleb's practical advice is to build systems that are "antifragile" — not mere
           { optionId: 'B', type: "Concept substitution", why: "robust means unaffected, while antifragile means growing stronger under pressure." },
         ],
         vocabNotes: ["antifragile adj. antifragile", "epistemic adj. epistemic"],
+        score: 2,
+      },
+    
+      {
+        id: 'sp20-q4', kind: 'choice', stem: 'Taleb\'s distinction between mediocristan and extremistan implies that',
+        options: [
+          { id: 'A', text: 'bell curves are useless everywhere' },
+          { id: 'B', text: 'the choice of statistical model should depend on whether a domain is thin- or fat-tailed' },
+          { id: 'C', text: 'wealth is more predictable than height' },
+          { id: 'D', text: 'averages are always misleading' },
+        ],
+        correctIds: ['B'],
+        analysis: 'The passage says bell curves work for mediocristan and fail for extremistan, and that in extremistan the curve is not just inaccurate but dangerous.',
+        distractors: [
+          { optionId: 'A', type: "Degree error", why: 'The passage says bell curves work well in mediocristan; the claim is domain-specific.' },
+          { optionId: 'C', type: "Opposite meaning", why: 'Wealth belongs to extremistan, the less predictable domain.' },
+        ],
+        vocabNotes: ['fat-tailed adj. having more extreme values than a normal distribution', 'mediocristan n. Taleb\'s term for thin-tailed domains'],
+        score: 2,
+      },
+      {
+        id: 'sp20-q5', kind: 'choice', stem: 'The term \'antifragile\' describes a system that',
+        options: [
+          { id: 'A', text: 'resists shocks without change' },
+          { id: 'B', text: 'is strengthened by stress' },
+          { id: 'C', text: 'is immune to failure' },
+          { id: 'D', text: 'avoids all risk' },
+        ],
+        correctIds: ['B'],
+        analysis: 'The passage distinguishes fragile, robust and antifragile: the first breaks, the second survives, and the third improves under stress, as the immune system and evolution do.',
+        distractors: [
+          { optionId: 'A', type: "Concept substitution", why: 'That describes robustness, which the passage explicitly distinguishes from antifragility.' },
+          { optionId: 'C', type: "Over-inference", why: 'Antifragile systems can still fail; they benefit from small stressors, not immunity to all harm.' },
+        ],
+        vocabNotes: ['antifragile adj. benefiting from shocks and volatility', 'robust adj. able to withstand stress without being strengthened'],
         score: 2,
       },
     ],
