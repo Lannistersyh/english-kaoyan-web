@@ -44,7 +44,10 @@ export default function SciencePhilosophy() {
   }
 
   const active = sciencePhilosophyArticles.find(q => q.id === activeId)
-  if (active) return <PracticeSession question={active} onExit={() => setActiveId(null)} />
+  if (active) {
+    const related = sciencePhilosophyArticles.filter(q => q.id !== active.id).slice(0, 5)
+    return <PracticeSession question={active} onExit={() => setActiveId(null)} related={related} onOpenRelated={openArticle} />
+  }
 
   return (
     <div className="study-page">

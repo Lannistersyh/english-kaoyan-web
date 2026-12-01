@@ -27,12 +27,14 @@ interface Props {
   isReview?: boolean
   onExit: () => void
   onGraded?: (graded: GradedAnswer[], score: number, total: number) => void
+  related?: Question[]
+  onOpenRelated?: (id: string) => void
 }
 
 type Phase = 'setup' | 'answering' | 'graded'
 
 /* * Practice state machine: setup → answering (timed) → graded (scoring/analysis/wrong questions archived/three questions) */
-export function PracticeSession({ question, isReview = false, onExit, onGraded }: Props) {
+export function PracticeSession({ question, isReview = false, onExit, onGraded, related, onOpenRelated }: Props) {
   const [phase, setPhase] = useState<Phase>('setup')
   const [answers, setAnswers] = useState<Record<string, string[]>>({})
   const [uncertain, setUncertain] = useState<Record<string, boolean>>({})
@@ -328,7 +330,7 @@ export function PracticeSession({ question, isReview = false, onExit, onGraded }
   return (
     <div className={question.type === 'reading' ? undefined : 'study-page'}>
       {/* Reading session actions */}
-      <div className={`action-bar${question.type === 'reading' ? '' : ' action-bar--study'}`} style={question.type === 'reading' ? { marginBottom: 20, marginLeft: -20, marginRight: -20, marginTop: -24 } : undefined}>
+      <div className={`action-bar${question.type === 'reading' ? ' pm-session-bar' : ' action-bar--study'}`}>
         <div className="action-bar__inner">
           <Button variant="ghost" onClick={onExit}>
 
@@ -358,6 +360,8 @@ export function PracticeSession({ question, isReview = false, onExit, onGraded }
         uncertain={uncertain}
         onAnswer={(itemId, a) => setAnswers({ ...answers, [itemId]: a })}
         onUncertain={(itemId, v) => setUncertain({ ...uncertain, [itemId]: v })}
+        related={related}
+        onOpenRelated={onOpenRelated}
       />
       <div className="flex-row" style={{ marginTop: 20, paddingTop: 16, borderTop: '1px solid var(--c-divider)' }}>
         <span className="muted">
