@@ -1,5 +1,10 @@
 import type { AnswerRecord, SubQuestion } from '../types'
 
+/** Maximum score available for a set of items: the sum of their per-item scores. */
+export function maxScore(items: SubQuestion[]): number {
+  return items.reduce((sum, item) => sum + (item.score ?? 1), 0)
+}
+
 /* * Objective question scoring:
  * - choice/gapfill: compare answer id with correctIds
  * - reorder: compare arrays for full equality
@@ -39,7 +44,7 @@ export function gradeAnswers(
       item,
     }
   })
-  const total = items.reduce((s, it) => s + (it.score ?? 1), 0)
+  const total = maxScore(items)
   const score = graded.reduce(
     (s, g) => s + (g.correct ? (g.item.score ?? 1) : 0),
     0,

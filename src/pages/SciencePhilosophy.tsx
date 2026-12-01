@@ -4,6 +4,7 @@ import { PracticeSession } from '../components/practice/PracticeSession'
 import { StudyCollection } from '../components/ui/StudyCollection'
 import { useLocalStorage } from '../hooks/useLocalStorage'
 import { STORAGE_KEYS, type Progress } from '../types'
+import { maxScore } from '../utils/scoring'
 
 export default function SciencePhilosophy() {
   const [activeId, setActiveId] = useState<string | null>(null)
@@ -25,7 +26,7 @@ export default function SciencePhilosophy() {
         ...current,
         [id]: prev
           ? { ...prev, readAt: now }
-          : { attempts: 0, bestScore: 0, total: article?.items.length ?? 0, lastAt: now, completed: false, readAt: now },
+          : { attempts: 0, bestScore: 0, total: maxScore(article?.items ?? []), lastAt: now, completed: false, readAt: now },
       }
     })
     setActiveId(id)

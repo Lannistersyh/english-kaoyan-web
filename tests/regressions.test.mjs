@@ -20,6 +20,7 @@ const importer = await bundled('src/utils/importer.ts')
 const data = await bundled('src/data/index.ts')
 const storage = await bundled('src/utils/storage.ts')
 const dictionary = await bundled('src/utils/dictionary.ts')
+const validation = await bundled('src/utils/validation.ts')
 const { scoringEndpoint } = await bundled('src/utils/scoringEndpoint.ts')
 const windowMock = new EventTarget()
 const values = new Map()
@@ -70,6 +71,25 @@ test('The template shown on the Import page parses every advertised category', (
   assert.match(writing.writingPrompt, /160-200 words/)
   assert.equal(writing.referenceEssay, 'Reference essay...')
   assert.ok(result.questions.find(q => q.type === 'cloze').items.every(item => item.score === 0.5))
+})
+test('Science and Philosophy keeps five questions and a ten-point maximum per article', () => {
+  const articles = data.sciencePhilosophyArticles
+  assert.equal(articles.length, 20)
+  for (const question of articles) {
+    assert.equal(question.items.length, 5, question.id)
+    assert.equal(scoring.maxScore(question.items), 10, question.id)
+    assert.equal(question.suggestedMinutes, 5, question.id)
+    for (const item of question.items) {
+      assert.equal(item.options.length, 4, item.id)
+      assert.equal(item.correctIds.length, 1, item.id)
+      assert.equal(item.distractors.every(d => !item.correctIds.includes(d.optionId)), true, item.id)
+    }
+  }
+})
+test('A progress record carrying a read marker survives storage validation', () => {
+  const record = { attempts: 0, bestScore: 0, total: 10, lastAt: 1, completed: false, readAt: 1 }
+  assert.equal(validation.validStoredData('ekw:progress', { 'sp-1': record }), true)
+  assert.equal(validation.validStoredData('ekw:progress', { 'sp-1': { attempts: 0, bestScore: 0, total: 10, lastAt: 1, completed: false } }), true)
 })
 test('Built-in content remains complete and contains no Chinese characters', () => {
   assert.equal(data.builtinQuestions.length, 72)
