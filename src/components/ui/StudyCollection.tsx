@@ -10,10 +10,11 @@ interface Props {
   onOpen: (id: string) => void
   /* Optional per-article read timestamps; when provided the list shows read state. */
   readAt?: Record<string, number>
+  onMarkUnread?: (id: string) => void
 }
 
 /* Shared PubMed-style results for the study collections. */
-export function StudyCollection({ questions, onOpen, readAt }: Props) {
+export function StudyCollection({ questions, onOpen, readAt, onMarkUnread }: Props) {
   const [source, setSource] = useState('')
   const [incomplete, setIncomplete] = useState(false)
   const [unreadOnly, setUnreadOnly] = useState(false)
@@ -87,6 +88,9 @@ export function StudyCollection({ questions, onOpen, readAt }: Props) {
                   {readAt && (readAt[q.id]
                     ? <span className="study-read" title={`Read ${new Date(readAt[q.id]).toLocaleDateString()}`}>Read</span>
                     : <span className="study-unread">Unread</span>)}
+                  {readAt && readAt[q.id] && onMarkUnread && (
+                    <button type="button" className="study-mark-unread" onClick={() => onMarkUnread(q.id)}>Mark unread</button>
+                  )}
                   {record?.completed ? <span className="study-completed">Completed</span> : 'Not practiced'}
                   {record?.attempts ? <div>Best score: {record.bestScore}/{record.total}</div> : null}
                 </div>

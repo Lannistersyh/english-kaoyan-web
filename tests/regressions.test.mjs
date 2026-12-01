@@ -86,14 +86,28 @@ test('Science and Philosophy keeps five questions and a ten-point maximum per ar
     }
   }
 })
+test('Advanced Reading holds ten exam-density passages with five questions each', () => {
+  const articles = data.examDensityArticles
+  assert.equal(articles.length, 10)
+  for (const question of articles) {
+    assert.equal(question.items.length, 5, question.id)
+    assert.equal(scoring.maxScore(question.items), 10, question.id)
+    assert.equal(question.suggestedMinutes, 6, question.id)
+    const words = question.passage.split(/\s+/).filter(Boolean).length
+    assert.ok(words >= 430 && words <= 620, question.id + ': ' + words + ' words')
+    for (const annotation of question.passageAnnotations ?? []) {
+      assert.ok(question.passage.includes(annotation.text), question.id + ' annotation: ' + annotation.text)
+    }
+  }
+})
 test('A progress record carrying a read marker survives storage validation', () => {
   const record = { attempts: 0, bestScore: 0, total: 10, lastAt: 1, completed: false, readAt: 1 }
   assert.equal(validation.validStoredData('ekw:progress', { 'sp-1': record }), true)
   assert.equal(validation.validStoredData('ekw:progress', { 'sp-1': { attempts: 0, bestScore: 0, total: 10, lastAt: 1, completed: false } }), true)
 })
 test('Built-in content remains complete and contains no Chinese characters', () => {
-  assert.equal(data.builtinQuestions.length, 72)
-  assert.equal(data.builtinQuestions.reduce((n, q) => n + q.items.length, 0), 336)
+  assert.equal(data.builtinQuestions.length, 82)
+  assert.equal(data.builtinQuestions.reduce((n, q) => n + q.items.length, 0), 386)
   assert.equal(/\p{Script=Han}/u.test(JSON.stringify(data.builtinQuestions)), false)
 })
 test('Dictionary lookup works offline for study words and uses exact English definitions online', async () => {

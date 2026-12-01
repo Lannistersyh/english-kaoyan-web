@@ -133,7 +133,7 @@ test('All passage annotations preserve the article text and expose unique jump t
       checked++
     }
   }
-  assert.equal(checked,153)
+  assert.equal(checked,193)
   const tree=app.PassageRenderer({text:'An alpha {{01}} omega.',annotations:[
     {id:'outer',type:'claim',text:'alpha {{01}} omega',note:''},{id:'inner',type:'keyword',text:'alpha',note:''},
   ],renderGap:number=>`[${number}]`})

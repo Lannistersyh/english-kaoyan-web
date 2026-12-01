@@ -32,6 +32,17 @@ export default function SciencePhilosophy() {
     setActiveId(id)
   }
 
+  /* Undo an accidental read marker without touching practice results. */
+  const markUnread = (id: string) => {
+    setProgress(current => {
+      const prev = current[id]
+      if (!prev?.readAt) return current
+      const next = { ...prev }
+      delete next.readAt
+      return { ...current, [id]: next }
+    })
+  }
+
   const active = sciencePhilosophyArticles.find(q => q.id === activeId)
   if (active) return <PracticeSession question={active} onExit={() => setActiveId(null)} />
 
@@ -39,7 +50,7 @@ export default function SciencePhilosophy() {
     <div className="study-page">
       <h1 className="page-title">Science and Philosophy</h1>
       <p className="page-sub">Explore cybernetics, information theory, philosophy, and scientific thought through annotated English articles.</p>
-      <StudyCollection questions={sciencePhilosophyArticles} onOpen={openArticle} readAt={readAt} />
+      <StudyCollection questions={sciencePhilosophyArticles} onOpen={openArticle} readAt={readAt} onMarkUnread={markUnread} />
     </div>
   )
 }

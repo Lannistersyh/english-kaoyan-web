@@ -39,7 +39,8 @@ test('Legacy question identifiers remain available and the expanded catalog has 
   for (const q of app.builtinQuestions) {
     assert.ok(!ids.has(q.id),q.id);ids.add(q.id)
   }
-  const existing = app.builtinQuestions.filter(q => !added.some(a => a.id === q.id))
+  const expanded = [...app.october2026Questions, ...app.examDensityArticles]
+  const existing = app.builtinQuestions.filter(q => !expanded.some(a => a.id === q.id))
   assert.equal(existing.length,48)
   for (const [type,count] of [['cloze',8],['reading',4],['matching',3],['translation',4],['writing',3]]) {
     for(let i=1;i<=count;i++) assert.ok(ids.has(`${type}-${i}`),`${type}-${i}`)

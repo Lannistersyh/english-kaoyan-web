@@ -6,6 +6,7 @@ import Home from './pages/Home'
 import Practice from './pages/Practice'
 import News from './pages/News'
 import SciencePhilosophy from './pages/SciencePhilosophy'
+import ExamDensity from './pages/ExamDensity'
 import Translation from './pages/Translation'
 import Writing from './pages/Writing'
 import Vocabulary from './pages/Vocabulary'
@@ -23,6 +24,7 @@ export type ViewName =
   | 'ce'
   | 'news'
   | 'philosophy'
+  | 'exams'
   | 'translation'
   | 'writing'
   | 'vocabulary'
@@ -34,6 +36,7 @@ const NAV: { view: ViewName; label: string }[] = [
   { view: 'home', label: "Home" },
   { view: 'news', label: "News Reading" },
   { view: 'philosophy', label: "Science and Philosophy" },
+  { view: 'exams', label: "Advanced Reading" },
   { view: 'practice', label: "Practice" },
   { view: 'ce', label: CE_NAV_LABEL },
   { view: 'translation', label: "Paraphrasing" },
@@ -57,6 +60,7 @@ const VIEWS: Record<ViewName, (props: PageProps) => JSX.Element> = {
   ce: CePage as unknown as (props: PageProps) => JSX.Element,
   news: News as (props: PageProps) => JSX.Element,
   philosophy: SciencePhilosophy as (props: PageProps) => JSX.Element,
+  exams: ExamDensity as (props: PageProps) => JSX.Element,
   translation: Translation as (props: PageProps) => JSX.Element,
   writing: Writing as (props: PageProps) => JSX.Element,
   vocabulary: Vocabulary as (props: PageProps) => JSX.Element,

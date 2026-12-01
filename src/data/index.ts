@@ -6,12 +6,14 @@ import { translationQuestions } from './translation'
 import { writingQuestions } from './writing'
 import { newsArticles } from './news'
 import { sciencePhilosophyArticles } from './science-philosophy'
+import { examDensityArticles } from './exam-density'
 import { october2026Questions } from './bank-202610'
 
 export { builtinVocabulary } from './vocabulary'
 export { builtinPatterns } from './patterns'
 export { newsArticles } from './news'
 export { sciencePhilosophyArticles } from './science-philosophy'
+export { examDensityArticles } from './exam-density'
 
 /* All built-in questions (built into the code, not stored in localStorage) */
 export const builtinQuestions: Question[] = [
@@ -22,6 +24,7 @@ export const builtinQuestions: Question[] = [
   ...writingQuestions,
   ...newsArticles,
   ...sciencePhilosophyArticles,
+  ...examDensityArticles,
   ...october2026Questions,
 ]
 

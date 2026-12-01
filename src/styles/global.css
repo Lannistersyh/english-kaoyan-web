@@ -1581,6 +1581,19 @@ p {
 .study-read { display: block; color: #20558a; font-weight: 600; }
 .study-unread { display: block; color: var(--c-text-secondary); }
 .study-read-summary { margin-left: 12px; font-size: 0.93rem; color: var(--c-text-secondary); }
+.study-mark-unread {
+  display: block;
+  margin-top: 2px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--c-link);
+  font: inherit;
+  font-size: 0.85rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.study-mark-unread:hover { text-decoration: none; }
 .study-page .item-list { gap: 0; }
 .study-page .item-row { border: 0; border-bottom: 1px solid var(--c-divider); padding: 16px 0; }
 .study-page .item-row__title { font-size: 20px; font-weight: 400; line-height: 1.4; }
