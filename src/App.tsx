@@ -16,6 +16,7 @@ import Settings from './pages/Settings'
 import { CePage, CE_NAV_LABEL } from './features/ce'
 import Dictionary from './components/dictionary/Dictionary'
 import { Modal } from './components/ui/Modal'
+import { PubmedFooter } from './components/ui/PubmedFooter'
 import { exportAll } from './utils/storage'
 
 export type ViewName =
@@ -225,21 +226,12 @@ export default function App() {
         <p>Save downloads a study backup. Import accepts the English format template. Display options opens your practice and backup settings.</p>
       </Modal>}
 
-      {/* Footer */}
-      <footer className="pm-footer">
-        <div className="pm-footer__inner">
-          <button type="button" className="text-link" onClick={() => setGuideOpen(true)}>Support</button>
-          <button type="button" className="text-link" onClick={() => setGuideOpen(true)}>Accessibility</button>
-          <a href="https://www.nlm.nih.gov/">NLM</a>
-          <a href="https://www.nih.gov/">NIH</a>
-          <a href="https://www.hhs.gov/">HHS</a>
-          <a href="https://www.usa.gov/">USA.gov</a>
-          <div className="pm-footer__copy">
+      <button type="button" className="pm-help" onClick={() => setGuideOpen(true)} aria-label="Help">
+        <span className="pm-help__owl" aria-hidden="true">🦉</span>
+        Help
+      </button>
 
-             English Study · Personal study replica of the PubMed layout
-          </div>
-        </div>
-      </footer>
+      <PubmedFooter onSupport={() => setGuideOpen(true)} />
     </div>
   )
 }
