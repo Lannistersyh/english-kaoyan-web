@@ -2642,3 +2642,30 @@ p {
 }
 
 .pm-badge-img + .pm-aside__box { margin-top: 26px; }
+
+/* Sidebar "Full text links" heading and journal wordmark, matched to the PubMed rail */
+.pm-aside__heading {
+  font-family: var(--font-stack);
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #5f6268;
+  margin-bottom: 14px;
+}
+.pm-journal-box {
+  border: 0;
+  padding: 0 0 12px;
+  background: transparent;
+  text-align: center;
+}
+.pm-journal-box__name {
+  font-size: 24px;
+  color: #26337e;
+  letter-spacing: -0.01em;
+}
+.pm-journal-box__sub {
+  font-size: 11.5px;
+  color: #26337e;
+  margin-top: 3px;
+}

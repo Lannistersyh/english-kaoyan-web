@@ -297,6 +297,7 @@ export function PubMedReadingView({ question, answers, onAnswer, uncertain, onUn
         </article>
 
         <aside className="pm-aside">
+          <div className="pm-aside__heading">Full text links</div>
           <div className="pm-journal-box">
             <div className="pm-journal-box__name">{meta.journal}</div>
             <div className="pm-journal-box__sub">Open access full text</div>
