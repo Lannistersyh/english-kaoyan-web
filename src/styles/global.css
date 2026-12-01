@@ -2695,3 +2695,40 @@ p {
 .pm-journal-box__name { font-size: 16px; }
 .pm-journal-box__sub { font-size: 10.5px; }
 .pm-aside__heading { font-size: 12px; letter-spacing: 0.02em; }
+
+/* Official NIH/NLM and PubMed wordmarks */
+.ncbi-header__logo-img {
+  width: 245px;
+  height: 33px;
+  display: block;
+  flex-shrink: 0;
+}
+.pm-logo { display: block; margin-right: 44px; }
+.pm-logo__img { width: 180px; height: auto; display: block; }
+
+/* Footer bands matched to the live NCBI footer */
+.pm-footer__follow {
+  background: #4773aa;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  padding: 16px;
+}
+.pm-footer__social { background: #dbdbdb; }
+.pm-footer__main { background: #205493; }
+.pm-linkout__list { list-style: none; padding-left: 0; margin: 0 0 12px; }
+.pm-linkout__list li { margin: 2px 0; }
+
+.pm-authors__sup { margin: 0 1px 0 3px; }
+
+.pm-footer__social svg { width: 40px; height: 40px; }
+.pm-footer__social span { width: 40px; height: 40px; }
+.pm-footer__col h3 { font-weight: 400; }
+.pm-footer__main { font-size: 14px; }
+@media (max-width: 700px) {
+  .ncbi-header__logo-img { width: 168px; height: 23px; }
+  .pm-logo { margin-right: 12px; }
+  .pm-logo__img { width: 128px; }
+}
+
+.pm-footer__legal { border-top: 0; padding-top: 4px; margin-top: 14px; }

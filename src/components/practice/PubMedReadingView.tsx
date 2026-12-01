@@ -115,7 +115,7 @@ export function PubMedReadingView({ question, answers, onAnswer, uncertain, onUn
                   {author}
                   <sup className="pm-authors__sup">{i + 1}</sup>
                 </button>
-                {i < meta.authors.length - 1 ? ',' : '.'}
+                {i < meta.authors.length - 1 ? ', ' : '.'}
               </span>
             ))}
           </div>

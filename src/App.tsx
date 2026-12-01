@@ -18,6 +18,8 @@ import Dictionary from './components/dictionary/Dictionary'
 import { Modal } from './components/ui/Modal'
 import { PubmedFooter } from './components/ui/PubmedFooter'
 import helpIcon from './assets/pubmed/help_owl.png'
+import nlmLogo from './assets/pubmed/nlm-logo.svg'
+import pubmedLogo from './assets/pubmed/pubmed-logo.svg'
 import { exportAll } from './utils/storage'
 
 export type ViewName =
@@ -144,11 +146,7 @@ export default function App() {
       {/* NCBI dark blue header */}
       <header className="ncbi-header">
         <div className="ncbi-header__inner">
-          <span className="ncbi-logo"><span className="ncbi-logo__mark">»</span>NIH</span>
-          <div className="ncbi-header__title">
-            <div className="ncbi-header__agency">National Library of Medicine</div>
-            <div className="ncbi-header__sub">National Center for Biotechnology Information</div>
-          </div>
+          <img className="ncbi-header__logo-img" src={nlmLogo} alt="NIH National Library of Medicine" />
           <div className="ncbi-header__right">
             {user ? (
               <>
@@ -170,9 +168,7 @@ export default function App() {
         <div className="search-band__inner">
           <div className="pm-logo" onClick={() => setView('home')} role="button" tabIndex={0}
             onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setView('home') } }}>
-            <span className="pm-logo__pub">Pub</span>
-            <span className="pm-logo__swoosh" />
-            <span className="pm-logo__med">Med</span><sup>®</sup>
+            <img className="pm-logo__img" src={pubmedLogo} alt="PubMed" />
           </div>
           <form className="pm-search" onSubmit={(e) => { e.preventDefault(); setSearchRevision(revision => revision + 1); setView('practice') }}>
             <input
@@ -209,6 +205,7 @@ export default function App() {
           </nav>
           <div className="action-bar__actions">
             <button className="btn" type="button" onClick={saveBackup}>Save</button>
+            <button className="btn" type="button" onClick={() => { window.location.href = `mailto:?subject=${encodeURIComponent('PubMed reading record')}&body=${encodeURIComponent(window.location.href)}` }}>Email</button>
             <button className="btn" type="button" onClick={() => setView('wrongbook')}>Send to</button>
             <button className="btn" type="button" onClick={() => setView('settings')}>Display options ⚙</button>
           </div>
