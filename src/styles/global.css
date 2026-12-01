@@ -2603,3 +2603,42 @@ p {
   .pm-journal-box__name { font-size: 17px; }
   .pm-action { font-size: 15px; padding: 9px 12px; }
 }
+
+/* Real badge / logo artwork cropped from the PubMed record page */
+.pm-badge-img {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  margin-top: 8px;
+}
+.pm-linked-img {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  margin-top: 8px;
+}
+.pm-tools-img {
+  display: block;
+  height: 44px;
+  width: auto;
+}
+.pm-help { background: #414141; }
+.pm-help__icon {
+  width: 26px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.pm-export {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.pm-export__icon {
+  height: 20px;
+  width: auto;
+  flex: none;
+}
+
+.pm-badge-img + .pm-aside__box { margin-top: 26px; }

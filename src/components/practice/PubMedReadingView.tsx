@@ -4,6 +4,12 @@ import { PassageRenderer } from './PassageRenderer'
 import type { BlockProps } from './types'
 import { QuestionProvenance } from './QuestionProvenance'
 import { Modal } from '../ui/Modal'
+import badgeFree from '../../assets/pubmed/badge_free_fulltext.png'
+import badgeDoi from '../../assets/pubmed/badge_doi.png'
+import badgeFt from '../../assets/pubmed/badge_fulltext_link.png'
+import linkedImg from '../../assets/pubmed/linked_discoveries.png'
+import toolsImg from '../../assets/pubmed/abstract_tools.png'
+import exportIcon from '../../assets/pubmed/export_citation_icon.png'
 
 const ANNOTATION_LABELS = {
   claim: "Claim",
@@ -26,7 +32,7 @@ const icons = {
   bookmark: <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4V3Z" fill="none" stroke="currentColor" strokeWidth="2" /></svg>,
   share: <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="3" fill="none" stroke="currentColor" strokeWidth="2" /><circle cx="18" cy="6" r="3" fill="none" stroke="currentColor" strokeWidth="2" /><circle cx="18" cy="18" r="3" fill="none" stroke="currentColor" strokeWidth="2" /><path d="m8.6 10.6 6.8-3.2M8.6 13.4l6.8 3.2" stroke="currentColor" strokeWidth="2" /></svg>,
   eye: <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z" fill="none" stroke="currentColor" strokeWidth="2" /><circle cx="12" cy="12" r="3" fill="currentColor" /></svg>,
-  star: <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.8 6.2 6.7.6-5 4.6 1.4 6.6L12 17.8 6.1 21l1.4-6.6-5-4.6 6.7-.6L12 3Z" fill="currentColor" /></svg>,
+  pin: <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6l-1 6 4 3v2h-5v7h-2v-7H6v-2l4-3-1-6Z" fill="currentColor" /></svg>,
   heart: <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-4.6-8-10a4.6 4.6 0 0 1 8-3 4.6 4.6 0 0 1 8 3c0 5.4-8 10-8 10Z" fill="currentColor" /></svg>,
   trash: <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M9 7V4h6v3M7 7l1 14h8l1-14" fill="none" stroke="currentColor" strokeWidth="2" /></svg>,
   external: <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9" fill="none" stroke="currentColor" strokeWidth="2" /><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" strokeWidth="2" /></svg>,
@@ -159,12 +165,7 @@ export function PubMedReadingView({ question, answers, onAnswer, uncertain, onUn
             <section className="pm-section pm-abstract" id="reading-passage">
               <div className="pm-section__head">
                 <h2 className="pm-section__title pm-section__title--bar">Abstract</h2>
-                <div className="pm-abstract__tools" aria-label="Abstract tools">
-                  <button type="button" className="pm-tool pm-tool--red" title="Highlight claims">{icons.pencil}</button>
-                  <button type="button" className="pm-tool pm-tool--amber" title="Highlight evidence">{icons.pencil}</button>
-                  <button type="button" className="pm-tool pm-tool--blue" title="Highlight key terms">{icons.pencil}</button>
-                  <button type="button" className="pm-tool pm-tool--round" title="What are these tools?">?</button>
-                </div>
+                <img className="pm-tools-img" src={toolsImg} alt="Abstract annotation tools" />
               </div>
               <div className="pm-section__content">
                 <PassageRenderer text={question.passage ?? ''} annotations={annotations} />
@@ -301,12 +302,9 @@ export function PubMedReadingView({ question, answers, onAnswer, uncertain, onUn
             <div className="pm-journal-box__sub">Open access full text</div>
           </div>
 
-          <div className="pm-badges">
-            <span className="pm-badge pm-badge--free"><span className="pm-badge__free">FREE</span> Full text</span>
-            <span className="pm-badge pm-badge--pmc"><span className="pm-badge__pmc">PMC</span></span>
-          </div>
-          <span className="pm-badge pm-badge--doi"><span className="pm-badge__doi">DOI</span> Digital Object Identifier</span>
-          <span className="pm-badge pm-badge--ft"><span className="pm-badge__ft">▤</span> Full-text Link</span>
+          <img className="pm-badge-img" src={badgeFree} alt="Free full text" />
+          <img className="pm-badge-img" src={badgeDoi} alt="Digital Object Identifier" />
+          <img className="pm-badge-img" src={badgeFt} alt="Full-text link" />
 
           <div className="pm-aside__box">
             <div className="pm-aside__label">Actions</div>
@@ -315,17 +313,20 @@ export function PubMedReadingView({ question, answers, onAnswer, uncertain, onUn
             <button className="pm-action" type="button" onClick={() => copy(window.location.href, 'Permalink')}>{icons.share} Permalink</button>
             <div className="pm-icon-row">
               <button className="pm-icon-btn pm-icon-btn--eye" type="button" title="Save" onClick={() => copy(window.location.href, 'Link')}>{icons.eye}</button>
-              <button className="pm-icon-btn" type="button" title="Recommend" onClick={() => setNotice('Recommendation saved')}>{icons.star}</button>
+              <button className="pm-icon-btn" type="button" title="Recommend" onClick={() => setNotice('Recommendation saved')}>{icons.pin}</button>
               <button className="pm-icon-btn" type="button" title="Favorite" onClick={() => setNotice('Added to favorites')}>{icons.heart}</button>
               <button className="pm-icon-btn" type="button" title="Remove" onClick={() => setNotice('Removed from this list')}>{icons.trash}</button>
             </div>
-            <button className="pm-export" type="button" onClick={() => setCiteOpen(true)}>⧉ Export to citation manager</button>
+            <button className="pm-export" type="button" onClick={() => setCiteOpen(true)}>
+              <img className="pm-export__icon" src={exportIcon} alt="" aria-hidden="true" />
+              Export to citation manager
+            </button>
             {notice && <div className="pm-aside__notice">{notice}</div>}
           </div>
 
           <div className="pm-aside__box">
             <div className="pm-aside__label">Experimental resource</div>
-            <div className="pm-linked">Linked Discoveries</div>
+            <img className="pm-linked-img" src={linkedImg} alt="Linked Discoveries" />
           </div>
 
           <div className="pm-aside__box">

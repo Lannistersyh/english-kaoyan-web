@@ -38,6 +38,7 @@ const result = await build({
     export {default as Vocabulary} from './src/pages/Vocabulary.tsx';
   `,resolveDir:process.cwd()},
   bundle:true,platform:'node',format:'esm',write:false,logLevel:'silent',jsx:'automatic',
+  loader:{'.png':'dataurl','.jpg':'dataurl','.svg':'dataurl'},
   plugins:[{name:'isolated-hooks',setup(builder){
     builder.onResolve({filter:/^react$/},()=>({path:'react',namespace:'audit'}))
     builder.onResolve({filter:/^react\/jsx-runtime$/},()=>({path:'jsx',namespace:'audit'}))

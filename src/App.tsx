@@ -17,6 +17,7 @@ import { CePage, CE_NAV_LABEL } from './features/ce'
 import Dictionary from './components/dictionary/Dictionary'
 import { Modal } from './components/ui/Modal'
 import { PubmedFooter } from './components/ui/PubmedFooter'
+import helpIcon from './assets/pubmed/help_owl.png'
 import { exportAll } from './utils/storage'
 
 export type ViewName =
@@ -227,7 +228,7 @@ export default function App() {
       </Modal>}
 
       <button type="button" className="pm-help" onClick={() => setGuideOpen(true)} aria-label="Help">
-        <span className="pm-help__owl" aria-hidden="true">🦉</span>
+        <img className="pm-help__icon" src={helpIcon} alt="" aria-hidden="true" />
         Help
       </button>
 
