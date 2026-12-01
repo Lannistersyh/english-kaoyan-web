@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 242 64" width="242" height="64" role="img" aria-label="Full-text link">
+  <rect x="0.5" y="0.5" width="241" height="63" fill="#ffffff" stroke="#b4b4b4" stroke-width="1"/>
+  <g>
+    <path d="M16 14 h22 l10 10 v32 h-32 z" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+    <path d="M38 14 v10 h10" fill="none" stroke="#9a9a9a" stroke-width="1.2"/>
+    <text x="32" y="48" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="700" fill="#d33a2c">PDF</text>
+    <path d="M22 30 c4 -6 10 -6 12 0 c-3 -3 -7 -3 -9 1 c3 -2 6 -1 8 1" fill="none" stroke="#e0554b" stroke-width="1.6"/>
+  </g>
+  <rect x="228" y="2" width="12" height="18" rx="2" fill="#e06961"/>
+  <text x="234" y="15" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" fill="#ffffff">1</text>
+  <text x="62" y="41" font-family="Arial, Helvetica, sans-serif" font-size="19.5" font-weight="700" fill="#262626">Full-text Link</text>
+</svg>

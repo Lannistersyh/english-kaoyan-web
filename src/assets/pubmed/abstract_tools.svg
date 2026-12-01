@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 324 85" width="324" height="85" role="img" aria-label="Abstract annotation tools">
+  <g fill="#ffffff" stroke="#cfcfcf" stroke-width="1.4">
+    <rect x="2" y="3" width="78" height="78" rx="9"/>
+    <rect x="86" y="3" width="78" height="78" rx="9"/>
+    <rect x="170" y="3" width="78" height="78" rx="9"/>
+  </g>
+  <g>
+    <g transform="translate(41 38) rotate(45)">
+      <rect x="-7" y="-21" width="14" height="27" rx="1.2" fill="#3f3f3f"/>
+      <path d="M-7 6 L0 18 L7 6 Z" fill="#3f3f3f"/>
+      <g stroke="#ffffff" stroke-width="1.5">
+        <line x1="-3.4" y1="-17" x2="-3.4" y2="2"/>
+        <line x1="0" y1="-17" x2="0" y2="2"/>
+        <line x1="3.4" y1="-17" x2="3.4" y2="2"/>
+      </g>
+    </g>
+    <g transform="translate(125 38) rotate(45)">
+      <rect x="-7" y="-21" width="14" height="27" rx="1.2" fill="#3f3f3f"/>
+      <path d="M-7 6 L0 18 L7 6 Z" fill="#3f3f3f"/>
+      <g stroke="#ffffff" stroke-width="1.5">
+        <line x1="-3.4" y1="-17" x2="-3.4" y2="2"/>
+        <line x1="0" y1="-17" x2="0" y2="2"/>
+        <line x1="3.4" y1="-17" x2="3.4" y2="2"/>
+      </g>
+    </g>
+    <g transform="translate(209 38) rotate(45)">
+      <rect x="-7" y="-21" width="14" height="27" rx="1.2" fill="#3f3f3f"/>
+      <path d="M-7 6 L0 18 L7 6 Z" fill="#3f3f3f"/>
+      <g stroke="#ffffff" stroke-width="1.5">
+        <line x1="-3.4" y1="-17" x2="-3.4" y2="2"/>
+        <line x1="0" y1="-17" x2="0" y2="2"/>
+        <line x1="3.4" y1="-17" x2="3.4" y2="2"/>
+      </g>
+    </g>
+  </g>
+  <rect x="12" y="60" width="58" height="8" fill="#ea7075"/>
+  <rect x="96" y="60" width="58" height="8" fill="#f7d774"/>
+  <rect x="180" y="60" width="58" height="8" fill="#88c1a2"/>
+  <circle cx="301" cy="42" r="16" fill="#ffffff" stroke="#1b4f7c" stroke-width="2.4"/>
+  <text x="301" y="49" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1b4f7c">?</text>
+</svg>

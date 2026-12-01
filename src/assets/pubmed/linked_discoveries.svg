@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 283 102" width="283" height="102" role="img" aria-label="Linked Discoveries">
+  <rect x="1.5" y="1.5" width="280" height="99" fill="#ffffff" stroke="#2a7cb8" stroke-width="3"/>
+  <circle cx="41" cy="31" r="17" fill="#5ac5d1"/>
+  <g>
+    <clipPath id="tr"><circle cx="84" cy="31" r="17"/></clipPath>
+    <g clip-path="url(#tr)">
+      <rect x="67" y="14" width="34" height="17" fill="#12314f"/>
+      <rect x="67" y="31" width="34" height="17" fill="#e9b53c"/>
+    </g>
+  </g>
+  <g>
+    <clipPath id="bl"><circle cx="41" cy="70" r="17"/></clipPath>
+    <g clip-path="url(#bl)">
+      <rect x="24" y="53" width="17" height="34" fill="#12314f"/>
+      <rect x="41" y="53" width="17" height="34" fill="#7fa8e0"/>
+    </g>
+  </g>
+  <circle cx="84" cy="70" r="17" fill="#d13742"/>
+  <text x="118" y="44" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#111111">Linked</text>
+  <text x="118" y="74" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#111111">Discoveries</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 242 64" width="242" height="64" role="img" aria-label="Digital Object Identifier">
+  <rect x="0.5" y="0.5" width="241" height="63" fill="#ffffff" stroke="#b4b4b4" stroke-width="1"/>
+  <circle cx="29" cy="32" r="22" fill="#fbb024"/>
+  <text x="29" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#1a1a1a">doi</text>
+  <text x="58" y="27" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1f1f1f">Digital Object</text>
+  <text x="58" y="48" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#1f1f1f">Identifier</text>
+</svg>
