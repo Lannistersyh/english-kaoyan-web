@@ -2732,3 +2732,24 @@ p {
 }
 
 .pm-footer__legal { border-top: 0; padding-top: 4px; margin-top: 14px; }
+
+/* Help widget: dark card with a lighter label strip, like the NCBI help button */
+.pm-help {
+  width: 56px;
+  padding: 8px 0 0;
+  gap: 0;
+  background: #414141;
+  border-radius: 6px 6px 0 0;
+  overflow: hidden;
+}
+.pm-help:hover { background: #2a2a2a; }
+.pm-help__icon { width: 40px; height: 40px; display: block; margin: 0 auto 4px; }
+.pm-help__label {
+  display: block;
+  width: 100%;
+  background: #6e6e6e;
+  color: #fff;
+  font-size: 12px;
+  line-height: 1.5;
+  padding: 2px 0 3px;
+}

@@ -17,7 +17,7 @@ import { CePage, CE_NAV_LABEL } from './features/ce'
 import Dictionary from './components/dictionary/Dictionary'
 import { Modal } from './components/ui/Modal'
 import { PubmedFooter } from './components/ui/PubmedFooter'
-import helpIcon from './assets/pubmed/help_owl.png'
+import helpIcon from './assets/pubmed/help_microscope.svg'
 import nlmLogo from './assets/pubmed/nlm-logo.svg'
 import pubmedLogo from './assets/pubmed/pubmed-logo.svg'
 import { exportAll } from './utils/storage'
@@ -137,7 +137,7 @@ export default function App() {
             <rect width="7" height="5.5" fill="#3c3b6e" />
             {[1, 3, 5].map(x => [1, 2.7, 4.4].map(y => <circle key={`${x}-${y}`} cx={x} cy={y} r="0.3" fill="white" />))}
           </svg>
-          <span>An official website of the</span>
+          <span>An official website of the Landon Sewell Design</span>
           <button className="gov-banner__link" type="button" aria-expanded={bannerOpen} onClick={() => setBannerOpen(!bannerOpen)}>Here's how you know</button>
         </div>
         {bannerOpen && <div className="gov-banner__details">This personal study replica uses the PubMed layout. Your practice data and account are managed by this English learning website.</div>}
@@ -226,7 +226,7 @@ export default function App() {
 
       <button type="button" className="pm-help" onClick={() => setGuideOpen(true)} aria-label="Help">
         <img className="pm-help__icon" src={helpIcon} alt="" aria-hidden="true" />
-        Help
+        <span className="pm-help__label">Help</span>
       </button>
 
       <PubmedFooter onSupport={() => setGuideOpen(true)} />
