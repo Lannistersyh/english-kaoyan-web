@@ -2,7 +2,7 @@ import http from 'node:http'
 import fs from 'node:fs'
 import path from 'node:path'
 import { scoreTranslation, corsHeaders } from './score.js'
-const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon', '.ttf': 'font/ttf', '.woff2': 'font/woff2' }
+const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon', '.ttf': 'font/ttf', '.woff2': 'font/woff2' }
 export function loadServerEnv(root) {
   for (const name of ['.env.local', '.env']) {
     const file = path.join(root, name)
@@ -44,10 +44,15 @@ export function createLocalServer(staticDir) {
     if (staticDir && (req.method === 'GET' || req.method === 'HEAD')) {
       let decoded
       try { decoded = decodeURIComponent(pathname) } catch { res.writeHead(400); res.end(); return }
-      const file = path.resolve(staticDir, `.${decoded === '/' ? '/index.html' : decoded}`)
-      if (!file.startsWith(path.resolve(staticDir) + path.sep)) { res.writeHead(403); res.end(); return }
+      const staticRoot = path.resolve(staticDir)
+      let file = path.resolve(staticRoot, `.${decoded === '/' ? '/index.html' : decoded}`)
+      if (!file.startsWith(staticRoot + path.sep) && file !== staticRoot) { res.writeHead(403); res.end(); return }
       let info
       try { info = fs.statSync(file) } catch { res.writeHead(404); res.end('Not found'); return }
+      if (info.isDirectory()) {
+        file = path.join(file, 'index.html')
+        try { info = fs.statSync(file) } catch { res.writeHead(404); res.end('Not found'); return }
+      }
       if (!info.isFile()) { res.writeHead(404); res.end('Not found'); return }
       res.writeHead(200, {'Content-Type':MIME[path.extname(file)] || 'application/octet-stream','Cache-Control':pathname.includes('/assets/')?'public, max-age=86400':'no-cache'})
       if (req.method === 'HEAD') res.end()

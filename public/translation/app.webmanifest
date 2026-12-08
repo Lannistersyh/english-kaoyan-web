@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "考研英语一翻译专项",
+  "short_name": "翻译专项",
+  "description": "5 篇真题与 5 篇原创模拟，含 50 句逐题解析与 100 张语境词汇卡，支持 iOS 离线使用。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#f5f4fa",
+  "background_color": "#f5f4fa",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
